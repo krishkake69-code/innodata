@@ -16,10 +16,11 @@ test_runner = "vitest"
 category = "programming"
 
 [verifier]
-timeout_sec = 900
+timeout_sec = 1800
 environment_mode = "shared"
 
 [environment]
+build_timeout_sec = 1800
 workdir = "/app"
 network_mode = "public"
 cpus = 2

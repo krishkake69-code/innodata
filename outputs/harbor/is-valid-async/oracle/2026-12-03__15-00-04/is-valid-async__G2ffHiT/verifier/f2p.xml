@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="6" failures="0" errors="0" time="0.005750972">
+    <testsuite name="packages/zod/src/v4/classic/tests/is-valid.test.ts" timestamp="2026-12-03T09:30:07.126Z" hostname="b3b4637f24b8" tests="6" failures="0" errors="0" skipped="0" time="0.005750972">
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid answers like safeParse.success" time="0.002788714">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid runs transforms and refinements for the verdict only" time="0.000508637">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid narrows to the input type" time="0.00017696">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid throws on async schemas; isValidAsync handles them" time="0.001085218">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid agrees with the compiled fast path and keeps the callback bound" time="0.000451733">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid is exported from zod/mini" time="0.000241488">
+        </testcase>
+    </testsuite>
+</testsuites>

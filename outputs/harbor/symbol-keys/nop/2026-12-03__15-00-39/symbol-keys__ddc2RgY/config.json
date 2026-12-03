@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "outputs/tasks/symbol-keys"
+    },
+    "trial_name": "symbol-keys__ddc2RgY",
+    "trials_dir": "outputs/harbor/symbol-keys/nop/2026-12-03__15-00-39",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "6eabb293-af29-4f48-b6b9-c7493b5c2b62"
+}

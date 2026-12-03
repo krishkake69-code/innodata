@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "outputs/tasks/is-valid-async"
+    },
+    "trial_name": "is-valid-async__mpiziVE",
+    "trials_dir": "outputs/harbor/is-valid-async/nop/2026-12-03__14-58-41",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "04145874-6702-4fbc-a7d1-ad578de13ac7"
+}

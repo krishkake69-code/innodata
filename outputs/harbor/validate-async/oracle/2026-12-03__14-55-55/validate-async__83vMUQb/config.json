@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "outputs/tasks/validate-async"
+    },
+    "trial_name": "validate-async__83vMUQb",
+    "trials_dir": "outputs/harbor/validate-async/oracle/2026-12-03__14-55-55",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "1b0b14c3-39c0-4b54-a24e-5183d44225ce"
+}

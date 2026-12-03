@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="86" failures="0" errors="0" time="0.034285656">
+    <testsuite name="packages/zod/src/v4/classic/tests/tuple.test.ts" timestamp="2026-12-03T09:33:59.747Z" hostname="2cc2698d4caf" tests="21" failures="0" errors="0" skipped="0" time="0.016683158">
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="successful validation" time="0.006303011">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="async validation" time="0.001435362">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple with optional elements" time="0.000989004">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple with optional elements followed by required" time="0.000379777">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple with all optional elements" time="0.000204117">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple fills defaults for missing trailing elements" time="0.001022377">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple fills defaults under async parse" time="0.000298655">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple keeps length-1 array for missing `.optional()` elements" time="0.001112499">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple result is dense when optional precedes a default" time="0.000359028">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple truncates absent optional rejections only when the output tail is optional" time="0.000288864">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple rejects absent optional before required output under async parse" time="0.000159911">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple rejects absent exact optional before defaulted output" time="0.000223283">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple preserves explicit undefined inside input even for optional-out schemas" time="0.000331571">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple does NOT break when a required slot fails past input length" time="0.000253157">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="tuple with rest schema" time="0.000223325">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="sparse array input" time="0.000143828">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="under-length tuple emits a single too_small with optStart minimum" time="0.000947297">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="too_big tuple still surfaces element-wise type errors for present indices" time="0.000245199">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="partial" time="0.000902924">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="partial leaves rest alone" time="0.000116288">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/tuple.test.ts" name="partial rejects a tuple carrying refinements" time="0.000105246">
+        </testcase>
+    </testsuite>
+    <testsuite name="packages/zod/src/v4/mini/tests/index.test.ts" timestamp="2026-12-03T09:33:59.749Z" hostname="2cc2698d4caf" tests="65" failures="0" errors="0" skipped="0" time="0.017602498">
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.boolean" time="0.001369281">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.bigint" time="0.000265406">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.symbol" time="0.000160077">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.date" time="0.000187868">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.coerce.string" time="0.000149828">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.coerce.number" time="0.00017266">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.coerce.boolean" time="0.000170077">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.coerce.bigint" time="0.000136953">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.coerce.date" time="0.000562521">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.iso.datetime" time="0.001409988">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.iso.date" time="0.000403152">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.iso.time" time="0.000287739">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.iso.duration" time="0.000220492">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.undefined" time="0.000135995">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.null" time="0.000108788">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.any" time="0.000139411">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.unknown" time="0.000099121">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.never" time="0.000086205">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.void" time="0.000094704">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.array" time="0.000229533">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.union" time="0.000222825">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.union([]) / z.xor([]) / z.discriminatedUnion(_, []) construct and reject all input" time="0.000478607">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.discriminatedUnion rejects object options missing the discriminator" time="0.000428692">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.discriminatedUnion infers mutually-recursive getter options" time="0.000359612">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.intersection" time="0.000385527">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.tuple" time="0.000595019">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.record" time="0.000953214">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.map" time="0.000426359">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.map invalid_element" time="0.000075539">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.map async" time="0.000621769">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.set" time="0.000286322">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.enum" time="0.000144203">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.enum - native" time="0.000104913">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.nativeEnum" time="0.000101537">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.literal" time="0.000086455">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.file" time="0.00021545">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.transform" time="0.000135536">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.transform async" time="0.000093288">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.preprocess" time="0.000058956">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.optional" time="0.000097663">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.nullable" time="0.000105538">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.default" time="0.000172369">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.catch" time="0.000158078">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.nan" time="0.000126953">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.pipe" time="0.000088205">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.readonly" time="0.000098038">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.templateLiteral" time="0.000697057">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.custom" time="0.000211325">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.check" time="0.000292239">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.with (alias for z.check)" time="0.000173952">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.instanceof" time="0.000112204">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.refine" time="0.000125953">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.transform" time="0.000036791">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.$brand()" time="0.000023833">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.lazy" time="0.000121995">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.json" time="0.00043315">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.stringbool" time="0.000567395">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.promise" time="0.000132578">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.pipe type enforcement" time="0.000122787">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="def typing" time="0.000408151">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="defaulted object schema returns shallow clone" time="0.000139703">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="runtime type property exists and returns correct values" time="0.000028416">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="type narrowing works with type property" time="0.000038457">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="getDiscriminatedOption" time="0.000108954">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/index.test.ts" name="z.partial on a tuple" time="0.000154994">
+        </testcase>
+    </testsuite>
+</testsuites>

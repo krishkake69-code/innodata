@@ -1,0 +1,12 @@
+{
+    "jobs_dir": "outputs/harbor/symbol-keys/oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "outputs/tasks/symbol-keys"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "outputs/tasks/is-valid-async"
+    },
+    "trial_name": "is-valid-async__G2ffHiT",
+    "trials_dir": "outputs/harbor/is-valid-async/oracle/2026-12-03__15-00-04",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "64dd0efb-54aa-43cf-b96e-c68e77b14bb5"
+}

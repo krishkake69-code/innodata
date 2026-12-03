@@ -15,8 +15,9 @@ cat outputs/tasks/validate-async/evidence/nop/reward.txt      # 0.0
 cat outputs/tasks/validate-async/evidence/oracle/reward.txt   # 1.0
 cat outputs/tasks/validate-async/evidence/mutant-0/reward.txt # < 1.0
 
-# 4. Show all five results
+# 4. Show all five results (local replay + official Harbor matrix)
 cat outputs/validation.json
+cat outputs/harbor_validation.json
 ```
 
 Talking points:

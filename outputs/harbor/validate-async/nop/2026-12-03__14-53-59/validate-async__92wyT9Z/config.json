@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "outputs/tasks/validate-async"
+    },
+    "trial_name": "validate-async__92wyT9Z",
+    "trials_dir": "outputs/harbor/validate-async/nop/2026-12-03__14-53-59",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "3c829ec3-85ee-447e-a955-5171223833f3"
+}

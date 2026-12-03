@@ -85,6 +85,11 @@ the incomplete implementation (reward < 1.0). All five tasks pass.
 - Removing a single hunk can leave an invalid patch (many zod files have one hunk), so
   mutation testing applies the real solution and reverts one source file instead.
 - The pipeline now rejects a task unless the **whole** base suite is green at `base_commit`.
+- Docker/Compose setup issues encountered while running the official matrix: the node
+  image needed `ca-certificates` for `git clone`, needed `python3` for the verifier
+  entrypoint, full-history clones exceeded the 600 s start timeout (now a depth-1 fetch
+  of the exact commit plus `build_timeout_sec = 1800`), and Compose v2 had to be linked
+  into the Docker CLI plugin directory.
 
 ## Declared tools and models
 
@@ -93,10 +98,13 @@ there are no API keys or usage-limit concerns. Tools: Python 3 (generator), Git,
 Node.js 22, pnpm 10.12.1, vitest (from the repository's devDependencies), Harbor 0.25.0
 (Python 3.12 environment), and Docker for the official validation runs.
 
-## Remaining steps outside this machine
+## Official validation and remaining step
 
-The official `harbor run -a nop` / `-a oracle` jobs require Docker, which was unavailable
-on the build machine; the local replay uses the same `grade.py` and reward rule. `DEMO.md`
-is the recording script for the walkthrough video; the video itself still needs to be
-captured on a machine with screen recording. Finalist presentation is scheduled for
-December 20.
+All five tasks passed the official Harbor 0.25.0 validation matrix in Docker: nop
+reward 0.0, oracle reward 1.0, zero exceptions, as recorded in `outputs/harbor_validation.json`
+and the job logs under `outputs/harbor/`. The local replay in `outputs/validation.json`
+uses the same `grade.py` and reward rule.
+
+`DEMO.md` is the recording script for the walkthrough video; the video itself still
+needs to be captured on a machine with screen recording. Finalist presentation is
+scheduled for December 20.

@@ -1,0 +1,5 @@
+$ pnpm exec vitest run --config vitest.task.config.ts --reporter=junit --outputFile=/logs/verifier/p2p.xml
+
+JUNIT report written to /logs/verifier/p2p.xml
+
+--- STDERR ---

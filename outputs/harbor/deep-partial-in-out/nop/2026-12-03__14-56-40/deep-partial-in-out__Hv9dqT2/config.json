@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "outputs/tasks/deep-partial-in-out"
+    },
+    "trial_name": "deep-partial-in-out__Hv9dqT2",
+    "trials_dir": "outputs/harbor/deep-partial-in-out/nop/2026-12-03__14-56-40",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "be782fc6-f3ed-439b-aafe-060404d79be4"
+}

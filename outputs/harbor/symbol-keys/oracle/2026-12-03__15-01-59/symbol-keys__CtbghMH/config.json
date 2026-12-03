@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "outputs/tasks/symbol-keys"
+    },
+    "trial_name": "symbol-keys__CtbghMH",
+    "trials_dir": "outputs/harbor/symbol-keys/oracle/2026-12-03__15-01-59",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "02fe2396-81f4-4e11-8f87-4d369819bace"
+}

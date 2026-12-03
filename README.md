@@ -69,14 +69,15 @@ outputs/validation.json validation matrix + mutation results
 
 All five `task.toml` files validate against the JSON schema from `harbor tasks schema`
 (Harbor 0.25.0). The pipeline also asserts that the **entire** base test suite is green
-at each `base_commit` before accepting a task. Evidence logs live in
-`outputs/tasks/<slug>/evidence/`.
+at each `base_commit` before accepting a task. Evidence logs live in `outputs/tasks/<slug>/evidence/`.
 
-Official containerized checks (on a Docker host):
+**Official Harbor 0.25.0 containerized jobs were also run for all five tasks** using
+`harbor run -p <task_dir> -a nop|oracle -k 1 -o <out_dir> --no-delete -y`: every task
+scored **0.0 on nop and 1.0 on oracle, with zero exceptions**. Full job logs and a
+summary are in `outputs/harbor/` and `outputs/harbor_validation.json`.
 
-```bash
-harbor run -p outputs/tasks/<slug> -a nop    -k 1 -o out/ --no-delete -y
-harbor run -p outputs/tasks/<slug> -a oracle -k 1 -o out/ --no-delete -y
-```
+Docker on this machine was provided by `colima` (`colima start --vm-type=vz`), the
+Docker CLI, and Docker Compose v2. The task Dockerfile fetches only the required commit
+to keep builds fast and installs `ca-certificates` and `python3` for the verifier.
 
 See `TECHNICAL.md`, `DECK_OUTLINE.md`, `DEMO.md`.

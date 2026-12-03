@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="6" failures="6" errors="0" time="0.005559823">
+    <testsuite name="packages/zod/src/v4/classic/tests/is-valid.test.ts" timestamp="2026-12-03T09:29:32.101Z" hostname="138595fcb4fa" tests="6" failures="6" errors="0" skipped="0" time="0.005559823">
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid answers like safeParse.success" time="0.002096309">
+            <failure message="isValid is not a function" type="TypeError">
+TypeError: isValid is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:7:12
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid runs transforms and refinements for the verdict only" time="0.000764147">
+            <failure message="isValid is not a function" type="TypeError">
+TypeError: isValid is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:22:12
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid narrows to the input type" time="0.000213047">
+            <failure message="isValid is not a function" type="TypeError">
+TypeError: isValid is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:29:9
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid throws on async schemas; isValidAsync handles them" time="0.000710645">
+            <failure message="isValidAsync is not a function" type="TypeError">
+TypeError: isValidAsync is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:41:18
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid agrees with the compiled fast path and keeps the callback bound" time="0.001063238">
+            <failure message="isValid is not a function" type="TypeError">
+TypeError: isValid is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:61:12
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/is-valid.test.ts" name="isValid is exported from zod/mini" time="0.000228173">
+            <failure message="isValid is not a function" type="TypeError">
+TypeError: isValid is not a function
+ ❯ packages/zod/src/v4/classic/tests/is-valid.test.ts:73:13
+            </failure>
+        </testcase>
+    </testsuite>
+</testsuites>

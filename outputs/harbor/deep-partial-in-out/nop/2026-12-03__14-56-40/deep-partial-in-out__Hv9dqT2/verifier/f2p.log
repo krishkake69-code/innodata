@@ -1,0 +1,5 @@
+$ pnpm exec vitest run --config vitest.task.config.ts --reporter=junit --outputFile=/logs/verifier/f2p.xml packages/zod/src/v4/classic/tests/in-out.test.ts packages/zod/src/v4/mini/tests/deep-partial.test.ts
+
+JUNIT report written to /logs/verifier/f2p.xml
+
+--- STDERR ---

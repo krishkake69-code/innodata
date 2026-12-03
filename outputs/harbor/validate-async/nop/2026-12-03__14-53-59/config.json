@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-03__14-53-59",
+    "jobs_dir": "outputs/harbor/validate-async/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "outputs/tasks/validate-async"
+        }
+    ]
+}

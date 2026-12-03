@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "outputs/harbor/is-valid-async/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "outputs/tasks/is-valid-async"
+        }
+    ]
+}

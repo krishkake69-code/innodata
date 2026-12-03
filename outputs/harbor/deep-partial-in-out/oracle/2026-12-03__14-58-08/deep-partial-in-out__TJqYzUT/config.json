@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "outputs/tasks/deep-partial-in-out"
+    },
+    "trial_name": "deep-partial-in-out__TJqYzUT",
+    "trials_dir": "outputs/harbor/deep-partial-in-out/oracle/2026-12-03__14-58-08",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "63802543-c70f-42f1-a560-797b4556bc0a"
+}

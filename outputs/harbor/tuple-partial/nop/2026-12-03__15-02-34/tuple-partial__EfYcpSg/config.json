@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "outputs/tasks/tuple-partial"
+    },
+    "trial_name": "tuple-partial__EfYcpSg",
+    "trials_dir": "outputs/harbor/tuple-partial/nop/2026-12-03__15-02-34",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "e51c3cdb-74da-4705-a184-dea9d0e0f095"
+}

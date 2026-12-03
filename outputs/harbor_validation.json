@@ -1,0 +1,72 @@
+{
+  "deep-partial-in-out": {
+    "nop": {
+      "reward": 0.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/deep-partial-in-out/nop/2026-12-03__14-56-40"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/deep-partial-in-out/oracle/2026-12-03__14-58-08"
+    }
+  },
+  "is-valid-async": {
+    "nop": {
+      "reward": 0.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/is-valid-async/nop/2026-12-03__14-58-41"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/is-valid-async/oracle/2026-12-03__15-00-04"
+    }
+  },
+  "symbol-keys": {
+    "nop": {
+      "reward": 0.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/symbol-keys/nop/2026-12-03__15-00-39"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/symbol-keys/oracle/2026-12-03__15-01-59"
+    }
+  },
+  "tuple-partial": {
+    "nop": {
+      "reward": 0.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/tuple-partial/nop/2026-12-03__15-02-34"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/tuple-partial/oracle/2026-12-03__15-03-57"
+    }
+  },
+  "validate-async": {
+    "nop": {
+      "reward": 0.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/validate-async/nop/2026-12-03__14-53-59"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "trials": 1,
+      "errors": 0,
+      "run": "outputs/harbor/validate-async/oracle/2026-12-03__14-55-55"
+    }
+  }
+}
