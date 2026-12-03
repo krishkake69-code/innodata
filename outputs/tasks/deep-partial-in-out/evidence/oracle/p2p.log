@@ -1,0 +1,5 @@
+$ /Users/priyanshuattri/Desktop/innodta/.tools/node_modules/.bin/pnpm exec vitest run --config vitest.task.config.ts --reporter=junit --outputFile=/Users/priyanshuattri/Desktop/innodta/outputs/tasks/deep-partial-in-out/evidence/oracle/p2p.xml
+
+JUNIT report written to /Users/priyanshuattri/Desktop/innodta/outputs/tasks/deep-partial-in-out/evidence/oracle/p2p.xml
+
+--- STDERR ---

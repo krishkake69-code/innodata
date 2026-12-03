@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/deep-partial-in-out"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Recursive deepPartial with runtime z.input/z.output"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "4e1720c80e65a6f2c8d1f9fc9da0ba3a1a4c9d86"
+source_commit = "5e608851fbc7659855e096239e36b9147af8a187"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]

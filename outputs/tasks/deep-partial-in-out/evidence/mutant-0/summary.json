@@ -1,0 +1,28 @@
+{
+  "reward": 0.0,
+  "n_fail_to_pass": 10,
+  "n_fail_to_pass_passed": 5,
+  "n_pass_to_pass": 2103,
+  "regression_failures": [
+    "packages/zod/src/v4/core/tests/extend.test.ts::safeExtend chaining preserves and overrides properties",
+    "packages/zod/src/v4/core/tests/extend.test.ts::extend with constructor field in shape",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record should parse objects with non-function constructor field",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record should still work with normal objects",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record should validate values according to schema even with constructor field",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record should work with different key types and constructor field",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record should skip non-enumerable own properties",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record fails on enumerable invalid values even when non-enumerable properties are present",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::record validates enumerable Symbol keys and skips non-enumerable Symbol keys",
+    "packages/zod/src/v4/core/tests/record-constructor.test.ts::z.json() accepts z.toJSONSchema() output (issue #5714)",
+    "packages/zod/src/v4/core/tests/recursive-tuples.test.ts::Recursive Tuples Regression #5089 > creates recursive tuple without crash",
+    "packages/zod/src/v4/core/tests/recursive-tuples.test.ts::Recursive Tuples Regression #5089 > parses recursive tuple data correctly",
+    "packages/zod/src/v4/core/tests/recursive-tuples.test.ts::Recursive Tuples Regression #5089 > matches #5089 expected behavior",
+    "packages/zod/src/v4/core/tests/recursive-tuples.test.ts::Recursive Tuples Regression #5089 > handles workaround pattern",
+    "packages/zod/src/v4/core/tests/recursive-tuples.test.ts::Recursive Tuples Regression #5089 > recursive arrays still work (comparison)",
+    "packages/zod/src/v4/core/tests/treeshake.test.ts::a minimal classic schema drops the registry symbols",
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check any inference",
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check unknown inference",
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check never inference",
+    "packages/zod/src/v4/classic/tests/apply.test.ts::basic apply (object)"
+  ]
+}

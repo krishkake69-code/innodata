@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/is-valid-async"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Add z.isValid and z.isValidAsync"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "749f545233d7035250620b92e4fc1afcc1bc2f99"
+source_commit = "37b015017b17420e81e76555066bdfa39c24cdc5"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]

@@ -1,0 +1,12 @@
+[
+  "packages/zod/src/v4/classic/tests/in-out.test.ts::z.input / z.output > flat codec: input/output give the right side",
+  "packages/zod/src/v4/classic/tests/in-out.test.ts::z.input / z.output > codec nested in object: output works recursively (regression #5224)",
+  "packages/zod/src/v4/classic/tests/in-out.test.ts::z.input / z.output > nested across record / map: matches the use case in #5224",
+  "packages/zod/src/v4/classic/tests/in-out.test.ts::z.input / z.output > schema without pipes is returned with identity (no clone)",
+  "packages/zod/src/v4/classic/tests/in-out.test.ts::z.input / z.output > runtime `z.input` agrees with type-level `z.input<T>`",
+  "packages/zod/src/v4/mini/tests/deep-partial.test.ts::mini deepPartial > makes a ZodMiniObject's fields optional recursively",
+  "packages/zod/src/v4/mini/tests/deep-partial.test.ts::mini deepPartial > preserves ZodMiniObject structural type (shape accessible)",
+  "packages/zod/src/v4/mini/tests/deep-partial.test.ts::mini deepPartial > tuple elements stay required",
+  "packages/zod/src/v4/mini/tests/deep-partial.test.ts::mini deepPartial > ZodMiniCodec preserved through deepPartial",
+  "packages/zod/src/v4/mini/tests/deep-partial.test.ts::mini deepPartial > recursive getter-based object is typeable"
+]

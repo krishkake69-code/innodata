@@ -1,0 +1,39 @@
+{
+  "repo_url": "https://github.com/colinhacks/zod.git",
+  "repo_name": "colinhacks/zod",
+  "after_tag": "v4.1.0",
+  "language": "typescript",
+  "test_runner": "vitest",
+  "features": [
+    {
+      "slug": "deep-partial-in-out",
+      "commit": "5e608851fbc7659855e096239e36b9147af8a187",
+      "title": "Recursive deepPartial with runtime z.input/z.output",
+      "area": "type-system"
+    },
+    {
+      "slug": "cyclic-data-memoizer",
+      "commit": "942bf8cb9a4085e66f785c04b5a9a3ed6877709c",
+      "title": "Parse inputs containing reference cycles with a memoizer",
+      "area": "runtime-core"
+    },
+    {
+      "slug": "is-valid-async",
+      "commit": "37b015017b17420e81e76555066bdfa39c24cdc5",
+      "title": "Add z.isValid and z.isValidAsync",
+      "area": "validation-api"
+    },
+    {
+      "slug": "symbol-keys",
+      "commit": "d85472c46e88cebfef454f681b8261b6853a9b4f",
+      "title": "Support declared symbol keys in z.object()",
+      "area": "schema-core"
+    },
+    {
+      "slug": "validate-async",
+      "commit": "62e6624bc72c4882968ac4ea2c4281b1a99a7ad4",
+      "title": "Add .validate() and .validateAsync() to Zod Classic",
+      "area": "safe-parsing-api"
+    }
+  ]
+}

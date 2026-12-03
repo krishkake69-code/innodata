@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/symbol-keys"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Support declared symbol keys in z.object()"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "d4108872383318e67c372eb7316244154ccda19b"
+source_commit = "d85472c46e88cebfef454f681b8261b6853a9b4f"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]

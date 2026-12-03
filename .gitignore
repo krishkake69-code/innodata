@@ -1,0 +1,8 @@
+.venv/
+.venv312/
+.tools/
+.cache/
+outputs/evidence/**/*.xml
+**/__pycache__/
+*.pyc
+.DS_Store

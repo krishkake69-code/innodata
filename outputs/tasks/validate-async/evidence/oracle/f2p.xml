@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="14" failures="0" errors="0" time="0.020119584">
+    <testsuite name="packages/zod/src/v4/classic/tests/validate.test.ts" timestamp="2026-12-03T07:14:15.322Z" hostname="Priyanshus-MacBook-Air-3.local" tests="14" failures="0" errors="0" skipped="0" time="0.020119584">
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate answers like safeParse.success" time="0.002492792">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate runs transforms and refinements for the verdict only" time="0.000461917">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate narrows to the input type" time="0.000158167">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate throws on async schemas; validateAsync handles them" time="0.001043666">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate agrees with the compiled fast path and keeps the callback bound" time="0.000475083">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="the validate shortcut is taken for callback-free schemas only" time="0.001766417">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="compiled validate keeps the fallback where INVALID is not a decidable rejection" time="0.001789">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="compiled validate agrees with the interpreter, verdict and throw alike" time="0.010473666">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="validate is exported from zod/mini" time="0.000358">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="the validate method matches the top-level function" time="0.000186125">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="the validate method narrows to the input type" time="0.000113292">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="the validate method takes a params argument" time="0.000091583">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="the validateAsync method handles async schemas the method form throws on" time="0.000137208">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/validate.test.ts" name="zod/mini has no validate method" time="0.000036375">
+        </testcase>
+    </testsuite>
+</testsuites>

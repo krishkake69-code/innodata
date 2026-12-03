@@ -1,0 +1,2 @@
+# Generator is stdlib-only; these are the exact versions used for local validation.
+pytest==8.4.1

@@ -1,0 +1,116 @@
+diff --git a/packages/zod/src/compile.ts b/packages/zod/src/compile.ts
+index 68f65eb4..e9fad2d0 100644
+--- a/packages/zod/src/compile.ts
++++ b/packages/zod/src/compile.ts
+@@ -36,6 +36,8 @@ core.globalConfig.postProcessor = (inst: any) => {
+       const compiled = compile(inst);
+       // Only the run wrapper. Copying the compiled parse/safeParse closures would make their fallback re-enter this instance and run user callbacks a third time.
+       inst._zod.run = compiled._zod.run;
++      inst._zod.bag.fastpass = compiled._zod.bag.fastpass;
++      inst._zod.bag.fallbackRun = compiled._zod.bag.fallbackRun;
+     } catch {
+       // Permanent fallback for unsupported schemas.
+       inst._zod.run = originalRun;
+diff --git a/packages/zod/src/v4/classic/parse.ts b/packages/zod/src/v4/classic/parse.ts
+index fdbc71d7..bdd30690 100644
+--- a/packages/zod/src/v4/classic/parse.ts
++++ b/packages/zod/src/v4/classic/parse.ts
+@@ -32,6 +32,8 @@ export const safeParseAsync: <T extends core.$ZodType>(
+   _ctx?: core.ParseContext<core.$ZodIssue>
+ ) => Promise<ZodSafeParseResult<core.output<T>>> = /* @__PURE__ */ core._safeParseAsync(ZodRealError) as any;
+ 
++export { isValid, isValidAsync } from "../core/index.js";
++
+ // Codec functions
+ export const encode: <T extends core.$ZodType>(
+   schema: T,
+diff --git a/packages/zod/src/v4/core/compile.ts b/packages/zod/src/v4/core/compile.ts
+index 78fdeff8..0efe31aa 100644
+--- a/packages/zod/src/v4/core/compile.ts
++++ b/packages/zod/src/v4/core/compile.ts
+@@ -135,8 +135,10 @@ export function compile<T extends SomeType>(schema: T): T {
+     if (ctx) (ctx as Record<symbol, unknown>)[FALLBACK_FLAG] = true;
+     return originalRun(payload, ctx);
+   };
+-  // Let later compiles of (or through) this run unwrap to the true runtime — both the global shim and repeated z.compile calls rely on this.
++  // Let later compiles of (or through) this run unwrap to the true runtime — both the global shim and repeated z.compile calls rely on this. The bag's fastpass lets the standalone isValid skip the payload and wrapper on the happy path.
+   (wrapped as { __originalRun?: typeof originalRun }).__originalRun = originalRun;
++  clone._zod.bag.fastpass = fast;
++  clone._zod.bag.fallbackRun = originalRun;
+   clone._zod.run = wrapped;
+ 
+   // The fast parse/safeParse closures fall back through the source schema's methods. If the source is shim- or wrapper-managed, those methods route into a compiled run and would execute user callbacks a third time on invalid input — the plain method → wrapper path is exactly 2x, so skip.
+diff --git a/packages/zod/src/v4/core/parse.ts b/packages/zod/src/v4/core/parse.ts
+index 57a11cab..687c80eb 100644
+--- a/packages/zod/src/v4/core/parse.ts
++++ b/packages/zod/src/v4/core/parse.ts
+@@ -105,6 +105,58 @@ export const _safeParseAsync: (_Err: $ZodErrorClass) => $SafeParseAsync = (_Err)
+ 
+ export const safeParseAsync: $SafeParseAsync = /* @__PURE__*/ _safeParseAsync(errors.$ZodRealError);
+ 
++// registry mirrors of the compiler's sentinels, so this module never imports the compiler
++const COMPILE_INVALID = /* @__PURE__ */ Symbol.for("zod.compile.invalid");
++const COMPILE_FALLBACK = /* @__PURE__ */ Symbol.for("zod.compile.fallback");
++
++interface CompiledBag {
++  fastpass?: (input: unknown) => unknown;
++  fallbackRun?: (payload: schemas.ParsePayload, ctx: schemas.ParseContextInternal) => unknown;
++}
++
++export type $IsValid = <T extends schemas.$ZodType>(
++  schema: T,
++  value: unknown,
++  _ctx?: schemas.ParseContext<errors.$ZodIssue>
++) => value is core.input<T>;
++
++export const isValid: $IsValid = ((
++  schema: schemas.$ZodType,
++  value: unknown,
++  _ctx?: schemas.ParseContext<errors.$ZodIssue>
++): boolean => {
++  const bag = schema._zod.bag as CompiledBag;
++  let result: unknown;
++  if (bag.fastpass && bag.fallbackRun) {
++    if (bag.fastpass(value) !== COMPILE_INVALID) return true;
++    const ctx: schemas.ParseContextInternal = _ctx ? { ..._ctx, async: false } : { async: false };
++    // skip nested fast paths on the fallback, so user callbacks keep the at-most-twice bound
++    (ctx as Record<symbol, unknown>)[COMPILE_FALLBACK] = true;
++    result = bag.fallbackRun({ value, issues: [] }, ctx);
++  } else {
++    const ctx: schemas.ParseContextInternal = _ctx ? { ..._ctx, async: false } : { async: false };
++    result = schema._zod.run({ value, issues: [] }, ctx);
++  }
++  if (result instanceof Promise) {
++    throw new core.$ZodAsyncError();
++  }
++  return (result as schemas.ParsePayload).issues.length === 0;
++}) as $IsValid;
++
++export type $IsValidAsync = <T extends schemas.$ZodType>(
++  schema: T,
++  value: unknown,
++  _ctx?: schemas.ParseContext<errors.$ZodIssue>
++) => Promise<boolean>;
++
++// no fast path: the compiler keeps async parses on the runtime, because a promise-returning callback that is not declared async compiles to a throw
++export const isValidAsync: $IsValidAsync = async (schema, value, _ctx) => {
++  const ctx: schemas.ParseContextInternal = _ctx ? { ..._ctx, async: true } : { async: true };
++  let result: unknown = schema._zod.run({ value, issues: [] }, ctx);
++  if (result instanceof Promise) result = await result;
++  return (result as schemas.ParsePayload).issues.length === 0;
++};
++
+ // Codec functions
+ export type $Encode = <T extends schemas.$ZodType>(
+   schema: T,
+diff --git a/packages/zod/src/v4/mini/parse.ts b/packages/zod/src/v4/mini/parse.ts
+index d4d1ee2f..0630e438 100644
+--- a/packages/zod/src/v4/mini/parse.ts
++++ b/packages/zod/src/v4/mini/parse.ts
+@@ -1,4 +1,6 @@
+ export {
++  isValid,
++  isValidAsync,
+   parse,
+   safeParse,
+   parseAsync,

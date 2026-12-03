@@ -1,0 +1,7 @@
+{
+  "reward": 1.0,
+  "n_fail_to_pass": 6,
+  "n_fail_to_pass_passed": 6,
+  "n_pass_to_pass": 2590,
+  "regression_failures": []
+}

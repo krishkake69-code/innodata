@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="6" failures="1" errors="0" time="0.00395125">
+    <testsuite name="packages/zod/src/v4/classic/tests/in-out.test.ts" timestamp="2026-12-03T05:56:01.352Z" hostname="192.168.1.4" tests="1" failures="1" errors="0" skipped="0" time="0">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="packages/zod/src/v4/classic/tests/in-out.test.ts" time="0">
+            <failure message="Cannot find module &apos;./deep-partial.js&apos; imported from /private/var/folders/nh/jfj5g59d1mb67gqw3x28fsqh0000gn/T/z2t-sl4qknpc/packages/zod/src/v4/classic/external.ts" type="Error">
+Error: Cannot find module &apos;./deep-partial.js&apos; imported from /private/var/folders/nh/jfj5g59d1mb67gqw3x28fsqh0000gn/T/z2t-sl4qknpc/packages/zod/src/v4/classic/external.ts
+ ❯ packages/zod/src/v4/classic/external.ts:30:1
+ ❯ packages/zod/src/index.ts:1:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: &apos;ERR_MODULE_NOT_FOUND&apos; }
+            </failure>
+        </testcase>
+    </testsuite>
+    <testsuite name="packages/zod/src/v4/mini/tests/deep-partial.test.ts" timestamp="2026-12-03T05:56:01.353Z" hostname="192.168.1.4" tests="5" failures="0" errors="0" skipped="0" time="0.00395125">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; makes a ZodMiniObject&apos;s fields optional recursively" time="0.001933167">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; preserves ZodMiniObject structural type (shape accessible)" time="0.000229708">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; tuple elements stay required" time="0.000735917">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; ZodMiniCodec preserved through deepPartial" time="0.000172375">
+        </testcase>
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; recursive getter-based object is typeable" time="0.000260875">
+        </testcase>
+    </testsuite>
+</testsuites>

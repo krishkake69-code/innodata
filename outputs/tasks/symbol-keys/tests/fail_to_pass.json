@@ -1,0 +1,11 @@
+[
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > parses and validates a declared symbol key",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > reports an invalid symbol value at the symbol's own path",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > honours optionality and defaults on a symbol key",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > a declared symbol key survives strict and loose",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > builder methods reach symbol keys",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > a cycle through a symbol key is detected like a string-keyed one",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > extend's refinement-overlap guard sees symbol keys",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > a symbol key is unrepresentable in JSON Schema",
+  "packages/zod/src/v4/classic/tests/object.test.ts::symbol keys in object shape > rejects a non-schema value under a symbol key"
+]

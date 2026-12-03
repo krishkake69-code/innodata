@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/cyclic-data-memoizer"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Parse inputs containing reference cycles with a memoizer"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "78b523f0e81c0f19939cd8ffeb945ebca76d1d2f"
+source_commit = "942bf8cb9a4085e66f785c04b5a9a3ed6877709c"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]

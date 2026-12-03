@@ -1,0 +1,6 @@
+[
+  "packages/zod/src/v4/classic/tests/validate.test.ts::the validate method matches the top-level function",
+  "packages/zod/src/v4/classic/tests/validate.test.ts::the validate method narrows to the input type",
+  "packages/zod/src/v4/classic/tests/validate.test.ts::the validate method takes a params argument",
+  "packages/zod/src/v4/classic/tests/validate.test.ts::the validateAsync method handles async schemas the method form throws on"
+]

@@ -1,0 +1,28 @@
+{
+  "reward": 0.0,
+  "n_fail_to_pass": 10,
+  "n_fail_to_pass_passed": 0,
+  "n_pass_to_pass": 2103,
+  "regression_failures": [
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check any inference",
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check unknown inference",
+    "packages/zod/src/v4/classic/tests/anyunknown.test.ts::check never inference",
+    "packages/zod/src/v4/classic/tests/apply.test.ts::basic apply (object)",
+    "packages/zod/src/v4/classic/tests/apply.test.ts::basic apply (number)",
+    "packages/zod/src/v4/classic/tests/apply.test.ts::The callback's return value becomes the apply's return value.",
+    "packages/zod/src/v4/classic/tests/array.test.ts::type inference",
+    "packages/zod/src/v4/classic/tests/array.test.ts::array min/max",
+    "packages/zod/src/v4/classic/tests/array.test.ts::array length",
+    "packages/zod/src/v4/classic/tests/array.test.ts::array.nonempty()",
+    "packages/zod/src/v4/classic/tests/array.test.ts::array.nonempty().max()",
+    "packages/zod/src/v4/classic/tests/array.test.ts::parse empty array in nonempty",
+    "packages/zod/src/v4/classic/tests/array.test.ts::get element",
+    "packages/zod/src/v4/classic/tests/array.test.ts::continue parsing despite array size error",
+    "packages/zod/src/v4/classic/tests/array.test.ts::parse should fail given sparse array",
+    "packages/zod/src/v4/classic/tests/assignability.test.ts::assignability",
+    "packages/zod/src/v4/classic/tests/assignability.test.ts::checks",
+    "packages/zod/src/v4/classic/tests/assignability.test.ts::assignability to $ZodType",
+    "packages/zod/src/v4/classic/tests/assignability.test.ts::assignability with narrowing",
+    "packages/zod/src/v4/classic/tests/assignability.test.ts::generic assignability in objects"
+  ]
+}

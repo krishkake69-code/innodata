@@ -1,0 +1,8 @@
+[
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid answers like safeParse.success",
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid runs transforms and refinements for the verdict only",
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid narrows to the input type",
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid throws on async schemas; isValidAsync handles them",
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid agrees with the compiled fast path and keeps the callback bound",
+  "packages/zod/src/v4/classic/tests/is-valid.test.ts::isValid is exported from zod/mini"
+]

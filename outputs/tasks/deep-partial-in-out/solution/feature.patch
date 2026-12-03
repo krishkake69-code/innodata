@@ -1,0 +1,450 @@
+diff --git a/packages/zod/src/v4/classic/deep-partial.ts b/packages/zod/src/v4/classic/deep-partial.ts
+new file mode 100644
+index 00000000..90bd0c86
+--- /dev/null
++++ b/packages/zod/src/v4/classic/deep-partial.ts
+@@ -0,0 +1,76 @@
++import type * as core from "../core/index.js";
++import { visit } from "../core/visit.js";
++import * as schemas from "./schemas.js";
++
++/** Distributes `.partial()` through every object in a schema type, preserving the wrappers around them. */
++// biome-ignore format: preserve vertical layout for readability.
++export type DeepPartial<T extends core.SomeType> =
++  T extends schemas.ZodObject<infer Shape, infer Config>
++    ? schemas.ZodObject<
++        { -readonly [K in keyof Shape]: schemas.ZodOptional<DeepPartial<Shape[K]>> },
++        Config
++      >
++  // Must precede ZodUnion; degrades to it, matching the runtime.
++  : T extends schemas.ZodDiscriminatedUnion<infer Options, any>
++    ? schemas.ZodUnion<
++        { -readonly [I in keyof Options]: Options[I] extends core.SomeType ? DeepPartial<Options[I]> : Options[I] }
++      >
++  : T extends schemas.ZodUnion<infer Options>
++    ? schemas.ZodUnion<
++        { -readonly [I in keyof Options]: Options[I] extends core.SomeType ? DeepPartial<Options[I]> : Options[I] }
++      >
++  : T extends schemas.ZodArray<infer El>
++    ? schemas.ZodArray<DeepPartial<El>>
++  : T extends schemas.ZodTuple<infer Items, infer Rest>
++    ? schemas.ZodTuple<
++        { -readonly [K in keyof Items]: Items[K] extends core.SomeType ? DeepPartial<Items[K]> : Items[K] },
++        Rest extends core.SomeType ? DeepPartial<Rest> : Rest
++      >
++  : T extends schemas.ZodIntersection<infer A, infer B>
++    ? schemas.ZodIntersection<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodRecord<infer K, infer V>
++    ? schemas.ZodRecord<K, DeepPartial<V>>
++  : T extends schemas.ZodMap<infer K, infer V>
++    ? schemas.ZodMap<K, DeepPartial<V>>
++  : T extends schemas.ZodSet<infer El>
++    ? schemas.ZodSet<DeepPartial<El>>
++  : T extends schemas.ZodOptional<infer Inner>
++    ? schemas.ZodOptional<DeepPartial<Inner>>
++  : T extends schemas.ZodNullable<infer Inner>
++    ? schemas.ZodNullable<DeepPartial<Inner>>
++  : T extends schemas.ZodDefault<infer Inner>
++    ? schemas.ZodDefault<DeepPartial<Inner>>
++  : T extends schemas.ZodPrefault<infer Inner>
++    ? schemas.ZodPrefault<DeepPartial<Inner>>
++  : T extends schemas.ZodNonOptional<infer Inner>
++    ? schemas.ZodNonOptional<DeepPartial<Inner>>
++  : T extends schemas.ZodCatch<infer Inner>
++    ? schemas.ZodCatch<DeepPartial<Inner>>
++  : T extends schemas.ZodReadonly<infer Inner>
++    ? schemas.ZodReadonly<DeepPartial<Inner>>
++  : T extends schemas.ZodSuccess<infer Inner>
++    ? schemas.ZodSuccess<DeepPartial<Inner>>
++  : T extends schemas.ZodPromise<infer Inner>
++    ? schemas.ZodPromise<DeepPartial<Inner>>
++  // Must precede ZodPipe, which both extend structurally, or the subtype is lost.
++  : T extends schemas.ZodCodec<infer A, infer B>
++    ? schemas.ZodCodec<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodPreprocess<infer B>
++    ? schemas.ZodPreprocess<DeepPartial<B>>
++  : T extends schemas.ZodPipe<infer A, infer B>
++    ? schemas.ZodPipe<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodLazy<infer Inner>
++    ? schemas.ZodLazy<DeepPartial<Inner>>
++  : T;
++
++/** Returns a copy of the schema with every nested object's properties made optional. */
++export function deepPartial<T extends core.SomeType>(schema: T): DeepPartial<T> {
++  return visit(schema, {
++    object: (s) => (s as schemas.ZodObject).partial(),
++    // Every partialed option now admits `undefined`, which the constructor rejects as a duplicate.
++    union: (s) => {
++      const def = s._zod.def as core.$ZodDiscriminatedUnionDef;
++      return def.discriminator === undefined ? s : schemas.union(def.options as schemas.ZodType[]);
++    },
++  }) as unknown as DeepPartial<T>;
++}
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index a3f682d8..ef1ae20a 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -5,7 +5,7 @@ export * from "./errors.js";
+ export * from "./parse.js";
+ export * from "./compat.js";
+ 
+-export type { infer, output, input } from "../core/index.js";
++export type { infer } from "../core/index.js";
+ export type { JSONType } from "../core/util.js";
+ export {
+   globalRegistry,
+@@ -27,6 +27,9 @@ export {
+ } from "../core/index.js";
+ export { toJSONSchema } from "../core/json-schema-processors.js";
+ export { fromJSONSchema } from "./from-json-schema.js";
++export { deepPartial } from "./deep-partial.js";
++// Types and values both, from one module — re-exporting the types from core would collide.
++export { input, output } from "./in-out.js";
+ 
+ export * as locales from "../locales/index.js";
+ 
+diff --git a/packages/zod/src/v4/classic/in-out.ts b/packages/zod/src/v4/classic/in-out.ts
+new file mode 100644
+index 00000000..2a60185e
+--- /dev/null
++++ b/packages/zod/src/v4/classic/in-out.ts
+@@ -0,0 +1,21 @@
++import type * as core from "../core/index.js";
++import { visit } from "../core/visit.js";
++import type * as schemas from "./schemas.js";
++
++// Co-located with the functions: a type and a value can only share a name from one module.
++export type input<T> = core.input<T>;
++export type output<T> = core.output<T>;
++
++/** Returns a copy of the schema with every pipe replaced by its input side. */
++export function input<T extends core.$ZodType>(schema: T): schemas.ZodType<core.input<T>, core.input<T>> {
++  return visit(schema, {
++    pipe: (s) => s._zod.def.in,
++  }) as schemas.ZodType<core.input<T>, core.input<T>>;
++}
++
++/** Returns a copy of the schema with every pipe replaced by its output side. */
++export function output<T extends core.$ZodType>(schema: T): schemas.ZodType<core.output<T>, core.output<T>> {
++  return visit(schema, {
++    pipe: (s) => s._zod.def.out,
++  }) as schemas.ZodType<core.output<T>, core.output<T>>;
++}
+diff --git a/packages/zod/src/v4/core/visit.ts b/packages/zod/src/v4/core/visit.ts
+new file mode 100644
+index 00000000..0ff87387
+--- /dev/null
++++ b/packages/zod/src/v4/core/visit.ts
+@@ -0,0 +1,190 @@
++// Traversal pattern adapted from Jaen's v3 `mapOnSchema` (Apache-2.0):
++// https://gist.github.com/jaens/7e15ae1984bb338c86eb5e452dee3010
++
++import * as schemas from "./schemas.js";
++import { clone } from "./util.js";
++
++const RESOLVING: unique symbol = Symbol("z.visit/resolving");
++type Resolving = typeof RESOLVING;
++
++type AnyZod = schemas.$ZodType;
++type Kind = schemas.$ZodTypeDef["type"];
++
++/** The concrete schema class for a `def.type`, or `$ZodType` for kinds with no dedicated class. */
++type SchemaOfKind<K extends Kind> = [Extract<schemas.$ZodTypes, { _zod: { def: { type: K } } }>] extends [never]
++  ? AnyZod
++  : Extract<schemas.$ZodTypes, { _zod: { def: { type: K } } }>;
++
++export type VisitFn = (node: AnyZod) => AnyZod;
++export type VisitHandlers = { [K in Kind]?: (node: SchemaOfKind<K>) => AnyZod };
++
++/**
++ * @internal Bottom-up rewrite of a schema tree. Unhandled kinds and unchanged branches keep their
++ * identity. Returns `$ZodType`: a visitor can swap in a schema of any type, so callers declare
++ * their own return type.
++ */
++export function visit(schema: schemas.SomeType, fn: VisitFn): AnyZod;
++export function visit(schema: schemas.SomeType, handlers: VisitHandlers): AnyZod;
++export function visit(schema: schemas.SomeType, fnOrHandlers: VisitFn | VisitHandlers): AnyZod {
++  const fn: VisitFn =
++    typeof fnOrHandlers === "function"
++      ? fnOrHandlers
++      : (node) => {
++          // A union of handlers isn't callable with one argument; handler `K` only ever sees kind `K`.
++          const h = (fnOrHandlers as VisitHandlers)[node._zod.def.type] as ((n: AnyZod) => AnyZod) | undefined;
++          return h ? h(node) : node;
++        };
++
++  const cache = new Map<AnyZod, AnyZod | Resolving>();
++
++  function run(s: AnyZod): AnyZod {
++    const cached = cache.get(s);
++    if (cached === RESOLVING) {
++      // Non-lazy cycle. Defer to parse time, when the cache holds the finished node.
++      return new schemas.$ZodLazy({
++        type: "lazy",
++        getter: () => cache.get(s) as AnyZod,
++      });
++    }
++    if (cached !== undefined) return cached;
++    cache.set(s, RESOLVING);
++    const mapped = fn(mapInner(s));
++    cache.set(s, mapped);
++    return mapped;
++  }
++
++  function mapInner(s: AnyZod): AnyZod {
++    const def = s._zod.def as any;
++    const kind = def.type as Kind;
++    switch (kind) {
++      case "object": {
++        const oldShape = def.shape as Record<string, AnyZod>;
++        const keys = Object.keys(oldShape);
++        let changed = false;
++        const newShape: Record<string, AnyZod> = {};
++        for (const k of keys) {
++          const mapped = run(oldShape[k]!);
++          if (mapped !== oldShape[k]) changed = true;
++          newShape[k] = mapped;
++        }
++        let newCatchall = def.catchall;
++        if (def.catchall) {
++          newCatchall = run(def.catchall);
++          if (newCatchall !== def.catchall) changed = true;
++        }
++        return changed ? clone(s, { ...def, shape: newShape, catchall: newCatchall }) : s;
++      }
++      case "array": {
++        const mapped = run(def.element);
++        return mapped === def.element ? s : clone(s, { ...def, element: mapped });
++      }
++      case "tuple": {
++        const oldItems = def.items as AnyZod[];
++        let changed = false;
++        const newItems: AnyZod[] = [];
++        for (const item of oldItems) {
++          const mapped = run(item);
++          if (mapped !== item) changed = true;
++          newItems.push(mapped);
++        }
++        let newRest = def.rest;
++        if (def.rest) {
++          newRest = run(def.rest);
++          if (newRest !== def.rest) changed = true;
++        }
++        return changed ? clone(s, { ...def, items: newItems, rest: newRest }) : s;
++      }
++      case "record":
++      case "map": {
++        const newKey = run(def.keyType);
++        const newVal = run(def.valueType);
++        return newKey === def.keyType && newVal === def.valueType
++          ? s
++          : clone(s, { ...def, keyType: newKey, valueType: newVal });
++      }
++      case "set": {
++        const newVal = run(def.valueType);
++        return newVal === def.valueType ? s : clone(s, { ...def, valueType: newVal });
++      }
++      case "union": {
++        const oldOptions = def.options as AnyZod[];
++        let changed = false;
++        const newOptions: AnyZod[] = [];
++        for (const opt of oldOptions) {
++          const mapped = run(opt);
++          if (mapped !== opt) changed = true;
++          newOptions.push(mapped);
++        }
++        return changed ? clone(s, { ...def, options: newOptions }) : s;
++      }
++      case "intersection": {
++        const newLeft = run(def.left);
++        const newRight = run(def.right);
++        return newLeft === def.left && newRight === def.right
++          ? s
++          : clone(s, { ...def, left: newLeft, right: newRight });
++      }
++      case "optional":
++      case "nullable":
++      case "default":
++      case "prefault":
++      case "catch":
++      case "readonly":
++      case "nonoptional":
++      case "promise":
++      case "success": {
++        const newInner = run(def.innerType);
++        return newInner === def.innerType ? s : clone(s, { ...def, innerType: newInner });
++      }
++      case "pipe": {
++        const newIn = run(def.in);
++        const newOut = run(def.out);
++        return newIn === def.in && newOut === def.out ? s : clone(s, { ...def, in: newIn, out: newOut });
++      }
++      case "function": {
++        const newInput = run(def.input);
++        const newOutput = run(def.output);
++        return newInput === def.input && newOutput === def.output
++          ? s
++          : clone(s, { ...def, input: newInput, output: newOutput });
++      }
++      case "lazy": {
++        // Invoking the getter here would trip the cycle check, so lazy nodes always re-clone.
++        const original = def.getter as () => AnyZod;
++        // Drop the memo, or it shadows the new getter forever.
++        const { _cachedInner, ...rest } = def;
++        return clone(s, { ...rest, getter: () => run(original()) });
++      }
++      // A leaf by choice: `parts` are regex fragments, not data positions.
++      case "template_literal":
++      // Leaves.
++      case "string":
++      case "number":
++      case "int":
++      case "boolean":
++      case "bigint":
++      case "symbol":
++      case "undefined":
++      case "null":
++      case "void":
++      case "never":
++      case "any":
++      case "unknown":
++      case "date":
++      case "nan":
++      case "enum":
++      case "literal":
++      case "file":
++      case "transform":
++      case "custom":
++        return s;
++      default: {
++        // A new built-in kind becomes a compile error here; unknown user kinds fall through.
++        kind satisfies never;
++        return s;
++      }
++    }
++  }
++
++  return run(schema as AnyZod);
++}
+diff --git a/packages/zod/src/v4/mini/deep-partial.ts b/packages/zod/src/v4/mini/deep-partial.ts
+new file mode 100644
+index 00000000..24df8059
+--- /dev/null
++++ b/packages/zod/src/v4/mini/deep-partial.ts
+@@ -0,0 +1,73 @@
++import type * as core from "../core/index.js";
++import { visit } from "../core/visit.js";
++import * as schemas from "./schemas.js";
++
++/** Mini counterpart of `classic/deep-partial.ts`'s `DeepPartial`. */
++// biome-ignore format: preserve vertical layout for readability.
++export type DeepPartial<T extends core.SomeType> =
++  T extends schemas.ZodMiniObject<infer Shape, infer Config>
++    ? schemas.ZodMiniObject<
++        { -readonly [K in keyof Shape]: schemas.ZodMiniOptional<DeepPartial<Shape[K]>> },
++        Config
++      >
++  : T extends schemas.ZodMiniDiscriminatedUnion<infer Options, any>
++    ? schemas.ZodMiniUnion<
++        { -readonly [I in keyof Options]: Options[I] extends core.SomeType ? DeepPartial<Options[I]> : Options[I] }
++      >
++  : T extends schemas.ZodMiniUnion<infer Options>
++    ? schemas.ZodMiniUnion<
++        { -readonly [I in keyof Options]: Options[I] extends core.SomeType ? DeepPartial<Options[I]> : Options[I] }
++      >
++  : T extends schemas.ZodMiniArray<infer El>
++    ? schemas.ZodMiniArray<DeepPartial<El>>
++  : T extends schemas.ZodMiniTuple<infer Items, infer Rest>
++    ? schemas.ZodMiniTuple<
++        { -readonly [K in keyof Items]: Items[K] extends core.SomeType ? DeepPartial<Items[K]> : Items[K] },
++        Rest extends core.SomeType ? DeepPartial<Rest> : Rest
++      >
++  : T extends schemas.ZodMiniIntersection<infer A, infer B>
++    ? schemas.ZodMiniIntersection<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodMiniRecord<infer K, infer V>
++    ? schemas.ZodMiniRecord<K, DeepPartial<V>>
++  : T extends schemas.ZodMiniMap<infer K, infer V>
++    ? schemas.ZodMiniMap<K, DeepPartial<V>>
++  : T extends schemas.ZodMiniSet<infer El>
++    ? schemas.ZodMiniSet<DeepPartial<El>>
++  : T extends schemas.ZodMiniOptional<infer Inner>
++    ? schemas.ZodMiniOptional<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniNullable<infer Inner>
++    ? schemas.ZodMiniNullable<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniDefault<infer Inner>
++    ? schemas.ZodMiniDefault<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniPrefault<infer Inner>
++    ? schemas.ZodMiniPrefault<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniNonOptional<infer Inner>
++    ? schemas.ZodMiniNonOptional<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniCatch<infer Inner>
++    ? schemas.ZodMiniCatch<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniReadonly<infer Inner>
++    ? schemas.ZodMiniReadonly<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniSuccess<infer Inner>
++    ? schemas.ZodMiniSuccess<DeepPartial<Inner>>
++  : T extends schemas.ZodMiniPromise<infer Inner>
++    ? schemas.ZodMiniPromise<DeepPartial<Inner>>
++  // Must precede ZodMiniPipe, which it extends structurally.
++  : T extends schemas.ZodMiniCodec<infer A, infer B>
++    ? schemas.ZodMiniCodec<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodMiniPipe<infer A, infer B>
++    ? schemas.ZodMiniPipe<DeepPartial<A>, DeepPartial<B>>
++  : T extends schemas.ZodMiniLazy<infer Inner>
++    ? schemas.ZodMiniLazy<DeepPartial<Inner>>
++  : T;
++
++/** See `classic/deep-partial.ts`. Mini variant uses `mini.partial(...)`. */
++export function deepPartial<T extends core.SomeType>(schema: T): DeepPartial<T> {
++  return visit(schema, {
++    object: (s) => schemas.partial(s as schemas.ZodMiniObject),
++    // See `classic/deep-partial.ts`.
++    union: (s) => {
++      const def = s._zod.def as core.$ZodDiscriminatedUnionDef;
++      return def.discriminator === undefined ? s : schemas.union(def.options as schemas.ZodMiniType[]);
++    },
++  }) as unknown as DeepPartial<T>;
++}
+diff --git a/packages/zod/src/v4/mini/external.ts b/packages/zod/src/v4/mini/external.ts
+index 67661e9e..b307223b 100644
+--- a/packages/zod/src/v4/mini/external.ts
++++ b/packages/zod/src/v4/mini/external.ts
+@@ -2,8 +2,10 @@ export * as core from "../core/index.js";
+ export * from "./parse.js";
+ export * from "./schemas.js";
+ export * from "./checks.js";
++export { deepPartial } from "./deep-partial.js";
++export { input, output } from "./in-out.js";
+ 
+-export type { infer, output, input } from "../core/index.js";
++export type { infer } from "../core/index.js";
+ export type { JSONType } from "../core/util.js";
+ export {
+   globalRegistry,
+diff --git a/packages/zod/src/v4/mini/in-out.ts b/packages/zod/src/v4/mini/in-out.ts
+new file mode 100644
+index 00000000..45194b8a
+--- /dev/null
++++ b/packages/zod/src/v4/mini/in-out.ts
+@@ -0,0 +1,21 @@
++import type * as core from "../core/index.js";
++import { visit } from "../core/visit.js";
++import type * as schemas from "./schemas.js";
++
++// See `classic/in-out.ts` for why these aliases exist.
++export type input<T> = core.input<T>;
++export type output<T> = core.output<T>;
++
++/** See `classic/in-out.ts`. */
++export function input<T extends core.$ZodType>(schema: T): schemas.ZodMiniType<core.input<T>, core.input<T>> {
++  return visit(schema, {
++    pipe: (s) => s._zod.def.in,
++  }) as schemas.ZodMiniType<core.input<T>, core.input<T>>;
++}
++
++/** See `classic/in-out.ts`. */
++export function output<T extends core.$ZodType>(schema: T): schemas.ZodMiniType<core.output<T>, core.output<T>> {
++  return visit(schema, {
++    pipe: (s) => s._zod.def.out,
++  }) as schemas.ZodMiniType<core.output<T>, core.output<T>>;
++}

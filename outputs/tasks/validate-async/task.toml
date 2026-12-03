@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/validate-async"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Add .validate() and .validateAsync() to Zod Classic"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "cafbee4772ef481611fef6f5fb9ed9a1b9597069"
+source_commit = "62e6624bc72c4882968ac4ea2c4281b1a99a7ad4"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]
