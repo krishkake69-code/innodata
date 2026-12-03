@@ -1,157 +1,157 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuites name="vitest tests" tests="85" failures="9" errors="0" time="0.020904333">
-    <testsuite name="packages/zod/src/v4/classic/tests/object.test.ts" timestamp="2026-12-03T07:13:29.644Z" hostname="Priyanshus-MacBook-Air-3.local" tests="85" failures="9" errors="0" skipped="0" time="0.020904333">
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object type inference" time="0.000459416">
+<testsuites name="vitest tests" tests="85" failures="9" errors="0" time="0.023736833">
+    <testsuite name="packages/zod/src/v4/classic/tests/object.test.ts" timestamp="2026-12-03T08:56:48.289Z" hostname="Priyanshus-MacBook-Air-3.local" tests="85" failures="9" errors="0" skipped="0" time="0.023736833">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object type inference" time="0.000453875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknown throw" time="0.000780958">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknown throw" time="0.000815167">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="shape() should return schema of particular key" time="0.000128167">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="shape() should return schema of particular key" time="0.000137542">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="correct parsing" time="0.000468">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="correct parsing" time="0.000495291">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="nonstrict by default" time="0.000116333">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="nonstrict by default" time="0.000146875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="parse optional keys " time="0.000332">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="parse optional keys " time="0.000396875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty object" time="0.000240334">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty object" time="0.000275583">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strip by default" time="0.000141875">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strip by default" time="0.000145709">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknownkeys override" time="0.000616542">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknownkeys override" time="0.000626167">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="passthrough unknown" time="0.000156083">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="passthrough unknown" time="0.000170375">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strip unknown" time="0.000114792">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strip unknown" time="0.000123125">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strict" time="0.000100625">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strict" time="0.000099458">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall inference" time="0.000136584">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall inference" time="0.000202">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall overrides strict" time="0.000120167">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall overrides strict" time="0.000221375">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall overrides strict" time="0.00007375">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall overrides strict" time="0.000104875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="optional keys are unset" time="0.000118917">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="optional keys are unset" time="0.000159917">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall parsing" time="0.000183875">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall parsing" time="0.000234584">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="nonexistent keys" time="0.000143416">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="nonexistent keys" time="0.000175916">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="test async union" time="0.000052916">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="test async union" time="0.000064041">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="test inferred merged type" time="0.000079125">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="test inferred merged type" time="0.000102042">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred type with Record shape" time="0.000037667">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred type with Record shape" time="0.000041417">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred merged object type with optional properties" time="0.000086166">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred merged object type with optional properties" time="0.000099209">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred unioned object type with optional properties" time="0.000049542">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred unioned object type with optional properties" time="0.000055">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred enum type" time="0.000209">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred enum type" time="0.000243334">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="z.keyof returns enum" time="0.000064875">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="z.keyof returns enum" time="0.000076292">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred partial object type with optional properties" time="0.000064">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred partial object type with optional properties" time="0.000073292">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred picked object type with optional properties" time="0.000049292">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred picked object type with optional properties" time="0.000057083">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred type for unknown/any keys" time="0.000568">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="inferred type for unknown/any keys" time="0.000102917">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strictObject" time="0.000158042">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="strictObject" time="0.000109916">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object with refine" time="0.000496">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object with refine" time="0.001059917">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="intersection of object with date" time="0.000322375">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="intersection of object with date" time="0.000359167">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="intersection of object with refine with date" time="0.000171958">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="intersection of object with refine with date" time="0.000189792">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="constructor key" time="0.00010525">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="constructor key" time="0.000116958">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="constructor key" time="0.000081791">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="constructor key" time="0.0000905">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall" time="0.000091083">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="catchall" time="0.000095792">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknownkeys merging" time="0.00004525">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="unknownkeys merging" time="0.000050833">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() throws when receiver has refinements" time="0.000083417">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() throws when receiver has refinements" time="0.000091292">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() throws when receiver has superRefine" time="0.000088833">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() throws when receiver has superRefine" time="0.00010025">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() preserves refinements on the second schema" time="0.000235334">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="merge() preserves refinements on the second schema" time="0.000256084">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() should return schema with new key" time="0.00012925">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() should return schema with new key" time="0.000140209">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() should have power to override existing key" time="0.000077958">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() should have power to override existing key" time="0.000084375">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() should have power to override existing key" time="0.000292417">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() should have power to override existing key" time="0.000316334">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() maintains refinements" time="0.000145542">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() maintains refinements" time="0.000160875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="passthrough index signature" time="0.000032042">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="passthrough index signature" time="0.000035416">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="assignability" time="0.000096542">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="assignability" time="0.000110291">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="null prototype" time="0.000042125">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="null prototype" time="0.000046875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty objects" time="0.000037375">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty objects" time="0.000043542">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="preserve key order" time="0.003510459">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="preserve key order" time="0.004005333">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty shape" time="0.000237166">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="empty shape" time="0.000285209">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="zodtype assignability" time="0.000070917">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="zodtype assignability" time="0.000088167">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="index signature in shape" time="0.000036708">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="index signature in shape" time="0.000043834">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() on object with refinements should throw when overwriting properties" time="0.000085792">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() on object with refinements should throw when overwriting properties" time="0.000094084">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() on object with refinements should not throw when adding new properties" time="0.000221625">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="extend() on object with refinements should not throw when adding new properties" time="0.000229208">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() on object with refinements should not throw" time="0.000077458">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="safeExtend() on object with refinements should not throw" time="0.000079375">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; looseObject drops __proto__ and preserves Object.prototype" time="0.000086667">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; looseObject drops __proto__ and preserves Object.prototype" time="0.000186208">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; passthrough drops __proto__" time="0.000058458">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; passthrough drops __proto__" time="0.000077166">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; catchall(unknown) drops __proto__" time="0.000083125">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; catchall(unknown) drops __proto__" time="0.000098958">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; safeParseAsync + jitless drops __proto__" time="0.000059083">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; safeParseAsync + jitless drops __proto__" time="0.000072">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strict surfaces __proto__ as unrecognized without copying it" time="0.000083708">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strict surfaces __proto__ as unrecognized without copying it" time="0.000097834">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strict accepts but strips a __proto__ key the shape declares" time="0.000151833">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strict accepts but strips a __proto__ key the shape declares" time="0.000188792">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strictObject and jitless agree with .strict()" time="0.000271292">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ in object catchall paths &gt; strictObject and jitless agree with .strict()" time="0.000312625">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; jit fastpass" time="0.000108333">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; jit fastpass" time="0.000118083">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; jitless" time="0.000060584">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; jitless" time="0.000061083">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; async" time="0.000073209">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; async" time="0.000085959">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; primitive value is stripped" time="0.000042666">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; primitive value is stripped" time="0.0000495">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; declared key is not validated" time="0.000032666">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; declared key is not validated" time="0.000039125">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; required, optional, and defaulted declarations are all stripped" time="0.000160667">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; required, optional, and defaulted declarations are all stripped" time="0.000193291">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; an own getter is not evaluated" time="0.000053">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; an own getter is not evaluated" time="0.000056667">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; pick keeps a declared key" time="0.000125458">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; pick keeps a declared key" time="0.000135459">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; omit rejects an undeclared key" time="0.000091625">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; omit rejects an undeclared key" time="0.000102792">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; partial rejects an undeclared key" time="0.000096333">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; partial rejects an undeclared key" time="0.000084583">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; required rejects an undeclared key" time="0.000073333">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; required rejects an undeclared key" time="0.000081417">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; shape helpers preserve a declared key" time="0.000192333">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; shape helpers preserve a declared key" time="0.000202125">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; Object.prototype is untouched" time="0.000070459">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="__proto__ as a declared shape key &gt; Object.prototype is untouched" time="0.000076875">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object parsing still reads ordinary inherited properties" time="0.000086417">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="object parsing still reads ordinary inherited properties" time="0.000088416">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; parses and validates a declared symbol key" time="0.001466708">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; parses and validates a declared symbol key" time="0.001645667">
             <failure message="expected { name: &apos;alice&apos; } to deeply equal { name: &apos;alice&apos;, [Symbol(sym)]: 42 }" type="AssertionError">
 AssertionError: expected { name: &apos;alice&apos; } to deeply equal { name: &apos;alice&apos;, [Symbol(sym)]: 42 }
 
@@ -166,13 +166,13 @@ AssertionError: expected { name: &apos;alice&apos; } to deeply equal { name: &ap
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:884:66
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; reports an invalid symbol value at the symbol&apos;s own path" time="0.000136833">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; reports an invalid symbol value at the symbol&apos;s own path" time="0.000154583">
             <failure message="Cannot read properties of undefined (reading &apos;issues&apos;)" type="TypeError">
 TypeError: Cannot read properties of undefined (reading &apos;issues&apos;)
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:893:26
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; honours optionality and defaults on a symbol key" time="0.000511834">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; honours optionality and defaults on a symbol key" time="0.00053675">
             <failure message="expected {} to deeply equal { [Symbol(sym)]: 7 }" type="AssertionError">
 AssertionError: expected {} to deeply equal { [Symbol(sym)]: 7 }
 
@@ -187,7 +187,7 @@ AssertionError: expected {} to deeply equal { [Symbol(sym)]: 7 }
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:898:66
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a declared symbol key survives strict and loose" time="0.000420542">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a declared symbol key survives strict and loose" time="0.000507958">
             <failure message="expected { extra: &apos;e&apos; } to deeply equal { extra: &apos;e&apos;, [Symbol(sym)]: 1 }" type="AssertionError">
 AssertionError: expected { extra: &apos;e&apos; } to deeply equal { extra: &apos;e&apos;, [Symbol(sym)]: 1 }
 
@@ -202,9 +202,9 @@ AssertionError: expected { extra: &apos;e&apos; } to deeply equal { extra: &apos
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:904:82
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; an undeclared symbol key is ignored, not passed through or flagged" time="0.000100167">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; an undeclared symbol key is ignored, not passed through or flagged" time="0.000102583">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; builder methods reach symbol keys" time="0.000290584">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; builder methods reach symbol keys" time="0.000309208">
             <failure message="expected true to be false // Object.is equality" type="AssertionError">
 AssertionError: expected true to be false // Object.is equality
 
@@ -217,7 +217,7 @@ AssertionError: expected true to be false // Object.is equality
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:916:69
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a cycle through a symbol key is detected like a string-keyed one" time="0.001550041">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a cycle through a symbol key is detected like a string-keyed one" time="0.000613417">
             <failure message="expected [Function] to throw an error" type="AssertionError">
 AssertionError: expected [Function] to throw an error
 
@@ -230,7 +230,7 @@ undefined
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:932:32
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; extend&apos;s refinement-overlap guard sees symbol keys" time="0.000218292">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; extend&apos;s refinement-overlap guard sees symbol keys" time="0.0014715">
             <failure message="expected [Function] to throw an error" type="AssertionError">
 AssertionError: expected [Function] to throw an error
 
@@ -243,7 +243,7 @@ undefined
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:938:57
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a symbol key is unrepresentable in JSON Schema" time="0.0005465">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; a symbol key is unrepresentable in JSON Schema" time="0.000760125">
             <failure message="expected [Function] to throw an error" type="AssertionError">
 AssertionError: expected [Function] to throw an error
 
@@ -256,7 +256,7 @@ undefined
  ❯ packages/zod/src/v4/classic/tests/object.test.ts:943:42
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; rejects a non-schema value under a symbol key" time="0.000111917">
+        <testcase classname="packages/zod/src/v4/classic/tests/object.test.ts" name="symbol keys in object shape &gt; rejects a non-schema value under a symbol key" time="0.00017">
             <failure message="expected [Function] to throw an error" type="AssertionError">
 AssertionError: expected [Function] to throw an error
 

@@ -1,0 +1,6 @@
+[
+  "packages/zod/src/v4/classic/tests/tuple.test.ts::partial",
+  "packages/zod/src/v4/classic/tests/tuple.test.ts::partial leaves rest alone",
+  "packages/zod/src/v4/classic/tests/tuple.test.ts::partial rejects a tuple carrying refinements",
+  "packages/zod/src/v4/mini/tests/index.test.ts::z.partial on a tuple"
+]

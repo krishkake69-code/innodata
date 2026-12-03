@@ -62,13 +62,15 @@ outputs/validation.json validation matrix + mutation results
 | Task | nop | oracle | F2P | P2P | mutant reward |
 | --- | --- | --- | --- | --- | --- |
 | deep-partial-in-out | 0.0 | 1.0 | 10 | 2103 | 0.5 |
-| cyclic-data-memoizer | 0.0 | 1.0 | 22 | 2155 | 0.0 |
+| tuple-partial | 0.0 | 1.0 | 4 | 2585 | 0.25 |
 | is-valid-async | 0.0 | 1.0 | 6 | 2590 | 0.17 |
 | symbol-keys | 0.0 | 1.0 | 9 | 2512 | 0.89 |
 | validate-async | 0.0 | 1.0 | 4 | 2703 | 0.0 |
 
 All five `task.toml` files validate against the JSON schema from `harbor tasks schema`
-(Harbor 0.25.0). Evidence logs live in `outputs/tasks/<slug>/evidence/`.
+(Harbor 0.25.0). The pipeline also asserts that the **entire** base test suite is green
+at each `base_commit` before accepting a task. Evidence logs live in
+`outputs/tasks/<slug>/evidence/`.
 
 Official containerized checks (on a Docker host):
 

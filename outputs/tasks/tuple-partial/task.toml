@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/tuple-partial"
+authors = [{ name = "Byte brigade", email = "support+innodata@hack2skill.com" }]
+description = "Make a tuple's items optional with .partial()"
+keywords = ["coding-task-factory", "zod", "typescript", "feature"]
+
+[metadata]
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "97edaf7dc4055935514de69dbd646c2fbe78b0f6"
+source_commit = "43f729db4aa0cedff6d6b3261f33f8556b3c7102"
+license = "MIT"
+language = "typescript"
+test_runner = "vitest"
+category = "programming"
+
+[verifier]
+timeout_sec = 900
+environment_mode = "shared"
+
+[environment]
+workdir = "/app"
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 1800
+
+[solution]

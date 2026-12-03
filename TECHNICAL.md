@@ -30,7 +30,7 @@ start from an unmodified repo, and are provably solvable and testable.
 | Task | Subsystem | Complexity |
 | --- | --- | --- |
 | deep-partial-in-out | recursive type utilities + runtime z.input/z.output | type-dispatched traversal over nested pipes |
-| cyclic-data-memoizer | runtime core | memoizer seam for self-referential inputs |
+| tuple-partial | tuple schema API | `.partial()` mapping for tuple items across classic/mini |
 | is-valid-async | parse/compile APIs | sync+async validity shortcuts across core/classic/mini |
 | symbol-keys | schema core + JSON Schema | declared symbol keys in object schemas |
 | validate-async | classic parsing API | transform-aware verdict with async variant |
@@ -70,7 +70,33 @@ the incomplete implementation (reward < 1.0). All five tasks pass.
 - Docker was unavailable on the build machine, so local replay uses the same
   `grade.py` and reward rule; official `harbor run` jobs remain a Docker-host step.
 
-## Possible improvements
+## Manual fixes and issues encountered (documented)
 
-An optional LLM rewrite of `instruction.md` (outside the critical path), more repos via
-`--discover`, and running the official Harbor matrix on a Docker host.
+- One candidate commit used the `nub` package manager, which is not on the npm registry;
+  it was replaced with an equally complex pnpm-based feature (`tuple-partial`).
+- Another `feat`-labelled commit had "Fixes #5346" in its body, so it was excluded to keep
+  strictly to the "no bug-fix tasks" scope rule.
+- At base, new tests that import a symbol added by the feature fail at *collection* time,
+  producing no individual test IDs. The pipeline detects that case and treats every
+  added test as a failing-to-passing test.
+- Zod's default vitest config runs several projects plus type-checking, duplicating junit
+  suites. A dedicated `vitest.task.config.ts` gives one suite per file and deterministic
+  names.
+- Removing a single hunk can leave an invalid patch (many zod files have one hunk), so
+  mutation testing applies the real solution and reverts one source file instead.
+- The pipeline now rejects a task unless the **whole** base suite is green at `base_commit`.
+
+## Declared tools and models
+
+No foundation model or coding agent is used to create requirements, code or tests, so
+there are no API keys or usage-limit concerns. Tools: Python 3 (generator), Git,
+Node.js 22, pnpm 10.12.1, vitest (from the repository's devDependencies), Harbor 0.25.0
+(Python 3.12 environment), and Docker for the official validation runs.
+
+## Remaining steps outside this machine
+
+The official `harbor run -a nop` / `-a oracle` jobs require Docker, which was unavailable
+on the build machine; the local replay uses the same `grade.py` and reward rule. `DEMO.md`
+is the recording script for the walkthrough video; the video itself still needs to be
+captured on a machine with screen recording. Finalist presentation is scheduled for
+December 20.

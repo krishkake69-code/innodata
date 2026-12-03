@@ -14,8 +14,9 @@
 5. **Harbor compliance** — schema 1.4, `instruction.md`, `solution/solve.sh`,
    `tests/test.sh` writing `/logs/verifier/reward.txt`, `environment/Dockerfile`,
    full 40-char `base_commit`, MIT license.
-6. **Results** — five tasks: nop 0.0, oracle 1.0, F2P 4–22, P2P 2103–2703, mutation
-   detected in all five; point to `outputs/validation.json` and evidence logs.
+6. **Results** — five tasks: nop 0.0, oracle 1.0, F2P 4–10, P2P 2103–2703, mutation
+   detected in all five; base suite fully green at every starting commit; point to
+   `outputs/validation.json` and evidence logs.
 7. **Demo** — generate one task, show the package tree and `instruction.md`, show
    nop vs oracle reward files, show a mutant reward, then show the five-task summary.
 8. **Design choices** — no LLM in critical path, source-only oracle, hidden tests,

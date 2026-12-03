@@ -327,9 +327,12 @@ def build_feature(repo: Path, feature: dict, config: dict, out_dir: Path) -> dic
             result.update(status="rejected", reason="no failing feature tests at base")
             return result
 
-        # Regressions: the full untouched base suite.
+        # Regressions: the full untouched base suite must be completely green.
         reset_work(work)
-        full, _ = vitest_results(work, [])
+        full, suite_error = vitest_results(work, [])
+        if suite_error or any(outcome == "FAILED" for outcome in full.values()):
+            result.update(status="rejected", reason="base suite is not fully green")
+            return result
         f2p_set = set(f2p)
         p2p = [key for key, outcome in full.items() if outcome == "PASSED" and key not in f2p_set]
         if not p2p:

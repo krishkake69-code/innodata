@@ -13,15 +13,15 @@
     "mutation_detected": true
   },
   {
-    "slug": "cyclic-data-memoizer",
-    "base_commit": "78b523f0e81c0f19939cd8ffeb945ebca76d1d2f",
-    "source_commit": "942bf8cb9a4085e66f785c04b5a9a3ed6877709c",
+    "slug": "tuple-partial",
+    "base_commit": "97edaf7dc4055935514de69dbd646c2fbe78b0f6",
+    "source_commit": "43f729db4aa0cedff6d6b3261f33f8556b3c7102",
     "status": "ok",
     "nop_reward": 0.0,
     "oracle_reward": 1.0,
-    "n_f2p": 22,
-    "n_p2p": 2155,
-    "mutant_reward": 0.0,
+    "n_f2p": 4,
+    "n_p2p": 2585,
+    "mutant_reward": 0.25,
     "mutant_file": "packages/zod/src/v4/classic/schemas.ts",
     "mutation_detected": true
   },

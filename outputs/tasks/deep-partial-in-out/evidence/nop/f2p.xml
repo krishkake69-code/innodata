@@ -1,66 +1,66 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuites name="vitest tests" tests="10" failures="10" errors="0" time="0.007254124">
-    <testsuite name="packages/zod/src/v4/classic/tests/in-out.test.ts" timestamp="2026-12-03T07:11:52.246Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="5" errors="0" skipped="0" time="0.004004291">
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; flat codec: input/output give the right side" time="0.002197792">
-            <failure message="input is not a function" type="TypeError">
-TypeError: input is not a function
- ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:10:14
-            </failure>
-        </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; codec nested in object: output works recursively (regression #5224)" time="0.00059775">
-            <failure message="output is not a function" type="TypeError">
-TypeError: output is not a function
- ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:21:23
-            </failure>
-        </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; nested across record / map: matches the use case in #5224" time="0.000378541">
-            <failure message="input is not a function" type="TypeError">
-TypeError: input is not a function
- ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:38:18
-            </failure>
-        </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; schema without pipes is returned with identity (no clone)" time="0.000146958">
-            <failure message="input is not a function" type="TypeError">
-TypeError: input is not a function
- ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:64:14
-            </failure>
-        </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; runtime `z.input` agrees with type-level `z.input&lt;T&gt;`" time="0.000118542">
-            <failure message="input is not a function" type="TypeError">
-TypeError: input is not a function
- ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:76:22
-            </failure>
-        </testcase>
-    </testsuite>
-    <testsuite name="packages/zod/src/v4/mini/tests/deep-partial.test.ts" timestamp="2026-12-03T07:11:52.248Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="5" errors="0" skipped="0" time="0.003249833">
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; makes a ZodMiniObject&apos;s fields optional recursively" time="0.001867167">
+<testsuites name="vitest tests" tests="10" failures="10" errors="0" time="0.00701975">
+    <testsuite name="packages/zod/src/v4/mini/tests/deep-partial.test.ts" timestamp="2026-12-03T08:55:07.146Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="5" errors="0" skipped="0" time="0.003213959">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; makes a ZodMiniObject&apos;s fields optional recursively" time="0.001815792">
             <failure message="deepPartial is not a function" type="TypeError">
 TypeError: deepPartial is not a function
  ❯ packages/zod/src/v4/mini/tests/deep-partial.test.ts:10:23
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; preserves ZodMiniObject structural type (shape accessible)" time="0.000328083">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; preserves ZodMiniObject structural type (shape accessible)" time="0.000330791">
             <failure message="deepPartial is not a function" type="TypeError">
 TypeError: deepPartial is not a function
  ❯ packages/zod/src/v4/mini/tests/deep-partial.test.ts:22:23
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; tuple elements stay required" time="0.000200291">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; tuple elements stay required" time="0.000198542">
             <failure message="deepPartial is not a function" type="TypeError">
 TypeError: deepPartial is not a function
  ❯ packages/zod/src/v4/mini/tests/deep-partial.test.ts:29:23
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; ZodMiniCodec preserved through deepPartial" time="0.00022025">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; ZodMiniCodec preserved through deepPartial" time="0.00022875">
             <failure message="deepPartial is not a function" type="TypeError">
 TypeError: deepPartial is not a function
  ❯ packages/zod/src/v4/mini/tests/deep-partial.test.ts:39:23
             </failure>
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; recursive getter-based object is typeable" time="0.000102417">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; recursive getter-based object is typeable" time="0.000106208">
             <failure message="deepPartial is not a function" type="TypeError">
 TypeError: deepPartial is not a function
  ❯ packages/zod/src/v4/mini/tests/deep-partial.test.ts:50:23
+            </failure>
+        </testcase>
+    </testsuite>
+    <testsuite name="packages/zod/src/v4/classic/tests/in-out.test.ts" timestamp="2026-12-03T08:55:07.148Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="5" errors="0" skipped="0" time="0.003805791">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; flat codec: input/output give the right side" time="0.002096625">
+            <failure message="input is not a function" type="TypeError">
+TypeError: input is not a function
+ ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:10:14
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; codec nested in object: output works recursively (regression #5224)" time="0.000556916">
+            <failure message="output is not a function" type="TypeError">
+TypeError: output is not a function
+ ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:21:23
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; nested across record / map: matches the use case in #5224" time="0.000360667">
+            <failure message="input is not a function" type="TypeError">
+TypeError: input is not a function
+ ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:38:18
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; schema without pipes is returned with identity (no clone)" time="0.000141625">
+            <failure message="input is not a function" type="TypeError">
+TypeError: input is not a function
+ ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:64:14
+            </failure>
+        </testcase>
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; runtime `z.input` agrees with type-level `z.input&lt;T&gt;`" time="0.000106542">
+            <failure message="input is not a function" type="TypeError">
+TypeError: input is not a function
+ ❯ packages/zod/src/v4/classic/tests/in-out.test.ts:76:22
             </failure>
         </testcase>
     </testsuite>

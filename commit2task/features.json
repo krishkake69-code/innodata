@@ -12,9 +12,9 @@
       "area": "type-system"
     },
     {
-      "slug": "cyclic-data-memoizer",
-      "commit": "942bf8cb9a4085e66f785c04b5a9a3ed6877709c",
-      "title": "Parse inputs containing reference cycles with a memoizer",
+      "slug": "tuple-partial",
+      "commit": "43f729db4aa0cedff6d6b3261f33f8556b3c7102",
+      "title": "Make a tuple's items optional with .partial()",
       "area": "runtime-core"
     },
     {

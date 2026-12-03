@@ -1,0 +1,72 @@
+diff --git a/packages/zod/src/v4/classic/schemas.ts b/packages/zod/src/v4/classic/schemas.ts
+index eff4346d..e83fbf8c 100644
+--- a/packages/zod/src/v4/classic/schemas.ts
++++ b/packages/zod/src/v4/classic/schemas.ts
+@@ -1855,19 +1855,36 @@ export interface ZodTuple<
+     core.$ZodTuple<T, Rest> {
+   "~standard": ZodStandardSchemaWithJSON<this>;
+   rest<Rest extends core.SomeType = core.$ZodType>(rest: Rest): ZodTuple<T, Rest>;
++  partial(): ZodTuple<{ -readonly [k in keyof T]: ZodOptional<T[k]> }, Rest>;
+ }
+ export const ZodTuple: core.$constructor<ZodTuple> = /*@__PURE__*/ core.$constructor("ZodTuple", (inst, def) => {
+   core.attachMemoizer(inst);
+   core.$ZodTuple.init(inst, def);
+   ZodType.init(inst, def);
+   inst._zod.processJSONSchema = (ctx, json, params) => processors.tupleProcessor(inst, ctx, json, params);
+-  inst.rest = (rest) =>
+-    inst.clone({
+-      ...inst._zod.def,
+-      rest: rest as any as core.$ZodType,
+-    }) as any;
++  _installLazyMethods(inst, "rest", _zodTupleMethods);
+ });
+ 
++function _zodTupleMethods(): _LazyMethodsOf<ZodTuple> {
++  return {
++    rest(rest) {
++      return this.clone({
++        ...this._zod.def,
++        rest: rest as any as core.$ZodType,
++      }) as any;
++    },
++    partial() {
++      const def = this._zod.def;
++      // a refinement was authored against the full arity; partialing would run it on a shorter array
++      if (def.checks?.length) throw new Error(".partial() cannot be used on tuple schemas containing refinements");
++      return this.clone({
++        ...def,
++        items: def.items.map((item) => new ZodOptional({ type: "optional", innerType: item })),
++      }) as any;
++    },
++  };
++}
++
+ export function tuple<T extends readonly [core.SomeType, ...core.SomeType[]]>(
+   items: T,
+   params?: string | core.$ZodTupleParams
+diff --git a/packages/zod/src/v4/mini/schemas.ts b/packages/zod/src/v4/mini/schemas.ts
+index 9a6eab8d..e6b04779 100644
+--- a/packages/zod/src/v4/mini/schemas.ts
++++ b/packages/zod/src/v4/mini/schemas.ts
+@@ -1012,8 +1012,19 @@ export function partial<T extends ZodMiniObject, M extends util.Mask<keyof T["sh
+   T["_zod"]["config"]
+ >;
+ // @__NO_SIDE_EFFECTS__
+-export function partial(schema: ZodMiniObject, mask?: object) {
+-  return util.partial(ZodMiniOptional, schema, mask);
++export function partial<T extends util.TupleItems, Rest extends SomeType | null>(
++  schema: ZodMiniTuple<T, Rest>
++): ZodMiniTuple<{ -readonly [k in keyof T]: ZodMiniOptional<T[k]> }, Rest>;
++// @__NO_SIDE_EFFECTS__
++export function partial(schema: ZodMiniObject | ZodMiniTuple, mask?: object) {
++  const def = schema._zod.def;
++  if (def.type !== "tuple") return util.partial(ZodMiniOptional, schema as ZodMiniObject, mask);
++  // a refinement was authored against the full arity; partialing would run it on a shorter array
++  if (def.checks?.length) throw new Error(".partial() cannot be used on tuple schemas containing refinements");
++  return util.clone(schema, {
++    ...def,
++    items: def.items.map((item) => new ZodMiniOptional({ type: "optional", innerType: item as core.$ZodType })),
++  });
+ }
+ 
+ // @__NO_SIDE_EFFECTS__

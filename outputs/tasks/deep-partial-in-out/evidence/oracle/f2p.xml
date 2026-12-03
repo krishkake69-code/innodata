@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuites name="vitest tests" tests="10" failures="0" errors="0" time="0.008012959">
-    <testsuite name="packages/zod/src/v4/classic/tests/in-out.test.ts" timestamp="2026-12-03T07:11:57.079Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="0" errors="0" skipped="0" time="0.004338167">
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; flat codec: input/output give the right side" time="0.001535583">
+<testsuites name="vitest tests" tests="10" failures="0" errors="0" time="0.00792">
+    <testsuite name="packages/zod/src/v4/classic/tests/in-out.test.ts" timestamp="2026-12-03T08:55:11.911Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="0" errors="0" skipped="0" time="0.00425775">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; flat codec: input/output give the right side" time="0.001494792">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; codec nested in object: output works recursively (regression #5224)" time="0.000982">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; codec nested in object: output works recursively (regression #5224)" time="0.000962833">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; nested across record / map: matches the use case in #5224" time="0.000973459">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; nested across record / map: matches the use case in #5224" time="0.000972333">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; schema without pipes is returned with identity (no clone)" time="0.000075416">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; schema without pipes is returned with identity (no clone)" time="0.00007325">
         </testcase>
-        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; runtime `z.input` agrees with type-level `z.input&lt;T&gt;`" time="0.000221417">
+        <testcase classname="packages/zod/src/v4/classic/tests/in-out.test.ts" name="z.input / z.output &gt; runtime `z.input` agrees with type-level `z.input&lt;T&gt;`" time="0.000211083">
         </testcase>
     </testsuite>
-    <testsuite name="packages/zod/src/v4/mini/tests/deep-partial.test.ts" timestamp="2026-12-03T07:11:57.080Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="0" errors="0" skipped="0" time="0.003674792">
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; makes a ZodMiniObject&apos;s fields optional recursively" time="0.001792542">
+    <testsuite name="packages/zod/src/v4/mini/tests/deep-partial.test.ts" timestamp="2026-12-03T08:55:11.911Z" hostname="Priyanshus-MacBook-Air-3.local" tests="5" failures="0" errors="0" skipped="0" time="0.00366225">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; makes a ZodMiniObject&apos;s fields optional recursively" time="0.001793333">
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; preserves ZodMiniObject structural type (shape accessible)" time="0.000209959">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; preserves ZodMiniObject structural type (shape accessible)" time="0.000208666">
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; tuple elements stay required" time="0.0006995">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; tuple elements stay required" time="0.000678166">
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; ZodMiniCodec preserved through deepPartial" time="0.000159958">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; ZodMiniCodec preserved through deepPartial" time="0.000157">
         </testcase>
-        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; recursive getter-based object is typeable" time="0.000248917">
+        <testcase classname="packages/zod/src/v4/mini/tests/deep-partial.test.ts" name="mini deepPartial &gt; recursive getter-based object is typeable" time="0.000246459">
         </testcase>
     </testsuite>
 </testsuites>
