@@ -1,4 +1,7 @@
-# 5-minute walkthrough script
+# Walkthrough
+
+Final video with ElevenLabs voiceover: `outputs/demo/voiceover-demo.mp4`.
+The on-screen steps recorded in it are below.
 
 ```bash
 # 1. Generate one task from a complex zod feature

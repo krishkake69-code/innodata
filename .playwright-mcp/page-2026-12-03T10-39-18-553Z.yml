@@ -1,0 +1,247 @@
+- generic [ref=f30e1]:
+  - generic [ref=f30e5]:
+    - generic [ref=f30e1187]:
+      - paragraph [ref=f30e1188]: Create a new voice
+      - generic [ref=f30e1189]:
+        - generic [ref=f30e1191]:
+          - generic [ref=f30e1192]:
+            - paragraph [ref=f30e1193]: Eleven v4 is here — our fastest and most emotive voice model yet.
+            - paragraph [ref=f30e1194]:
+              - link "Try it out" [ref=f30e1195] [cursor=pointer]:
+                - /url: /app/speech-synthesis/text-to-speech?model_id=eleven_v4
+          - button "Dismiss" [ref=f30e1197] [cursor=pointer]
+        - generic [ref=f30e1200]:
+          - generic [ref=f30e1208]:
+            - generic [ref=f30e1209]:
+              - banner [ref=f30e1210]:
+                - generic [ref=f30e1211]:
+                  - button "Menu" [ref=f30e1212] [cursor=pointer]
+                  - generic [ref=f30e1215]: Studio
+                  - generic [ref=f30e1217]: /
+                  - button "Edit field" [ref=f30e1219]:
+                    - generic [ref=f30e1221]: demo-input
+                - generic [ref=f30e1223]:
+                  - combobox [ref=f30e1224] [cursor=pointer]: 16:9
+                  - button "Share" [ref=f30e1227] [cursor=pointer]
+                  - button "Export" [expanded] [ref=f30e1229] [cursor=pointer]
+                  - button "Your profile" [ref=f30e1230] [cursor=pointer]:
+                    - img "Priyanshu Attri" [ref=f30e1242]
+              - generic [ref=f30e1243]:
+                - generic [ref=f30e1244]:
+                  - generic [ref=f30e1245]:
+                    - button "Library" [ref=f30e1246] [cursor=pointer]
+                    - button "Brand Kits" [ref=f30e1251] [cursor=pointer]
+                    - button "Script" [ref=f30e1256] [cursor=pointer]
+                    - button "Captions" [ref=f30e1261] [cursor=pointer]
+                  - generic [ref=f30e1272]:
+                    - generic [ref=f30e1273]: Video
+                    - generic [ref=f30e1279]:
+                      - button "Select version" [ref=f30e1283] [cursor=pointer]:
+                        - generic [ref=f30e1284]:
+                          - button [ref=f30e1285]:
+                            - button "Play" [ref=f30e1288]
+                          - generic:
+                            - generic:
+                              - button "More actions"
+                      - generic [ref=f30e1292]:
+                        - tablist [ref=f30e1294]:
+                          - tab "General" [selected] [ref=f30e1295] [cursor=pointer]
+                          - tab "AI Tools" [ref=f30e1297] [cursor=pointer]
+                        - generic [ref=f30e1299]:
+                          - generic [ref=f30e1300]:
+                            - generic [ref=f30e1301]: Appearance
+                            - generic [ref=f30e1304]:
+                              - generic [ref=f30e1305]:
+                                - slider [ref=f30e1306]:
+                                  - generic [ref=f30e1307]: Position X
+                                  - generic [ref=f30e1308]: 0%
+                                - slider [ref=f30e1309]:
+                                  - generic [ref=f30e1310]: Position Y
+                                  - generic [ref=f30e1311]: 0%
+                              - slider [ref=f30e1312]:
+                                - generic [ref=f30e1313]: Scale
+                                - generic [ref=f30e1314]: 100%
+                              - slider [ref=f30e1315]:
+                                - generic [ref=f30e1316]: Rotation
+                                - generic [ref=f30e1317]: 0°
+                              - slider [ref=f30e1318]:
+                                - generic [ref=f30e1319]: Opacity
+                                - generic [ref=f30e1320]: 100%
+                              - generic [ref=f30e1321]:
+                                - switch "clip-flip-h-field" [ref=f30e1322] [cursor=pointer]:
+                                  - generic [ref=f30e1323]:
+                                    - generic [ref=f30e1324]: Flip H
+                                    - generic [ref=f30e1325]:
+                                      - switch [aria-hidden]
+                                - switch "clip-flip-v-field" [ref=f30e1326] [cursor=pointer]:
+                                  - generic [ref=f30e1327]:
+                                    - generic [ref=f30e1328]: Flip V
+                                    - generic [ref=f30e1329]:
+                                      - switch [aria-hidden]
+                          - generic [ref=f30e1330]:
+                            - generic [ref=f30e1331]: Animation
+                            - generic [ref=f30e1334]:
+                              - generic [ref=f30e1335]:
+                                - combobox [ref=f30e1336] [cursor=pointer]:
+                                  - generic [ref=f30e1337]: Animate in
+                                  - generic [ref=f30e1338]: None
+                                - slider [disabled] [ref=f30e1342]:
+                                  - generic [ref=f30e1343]: Duration
+                                  - generic [ref=f30e1344]: 0s
+                              - generic [ref=f30e1345]:
+                                - combobox [ref=f30e1346] [cursor=pointer]:
+                                  - generic [ref=f30e1347]: Animate out
+                                  - generic [ref=f30e1348]: None
+                                - slider [disabled] [ref=f30e1352]:
+                                  - generic [ref=f30e1353]: Duration
+                                  - generic [ref=f30e1354]: 0s
+                          - generic [ref=f30e1355]:
+                            - generic [ref=f30e1356]: Audio
+                            - generic [ref=f30e1359]:
+                              - slider [ref=f30e1360]:
+                                - generic [ref=f30e1361]: Volume
+                                - generic [ref=f30e1362]: 100%
+                              - generic [ref=f30e1363]:
+                                - slider [ref=f30e1364]:
+                                  - generic [ref=f30e1365]: Fade in
+                                  - generic [ref=f30e1366]: 0s
+                                - slider [ref=f30e1367]:
+                                  - generic [ref=f30e1368]: Fade out
+                                  - generic [ref=f30e1369]: 0s
+                              - switch "clip-mute-field" [ref=f30e1370] [cursor=pointer]:
+                                - generic [ref=f30e1371]:
+                                  - generic [ref=f30e1372]: Mute
+                                  - generic [ref=f30e1373]:
+                                    - switch [aria-hidden]
+                          - generic [ref=f30e1374]:
+                            - generic [ref=f30e1375]: Timing
+                            - generic [ref=f30e1378]:
+                              - slider [ref=f30e1379]:
+                                - generic [ref=f30e1380]: Speed
+                                - generic [ref=f30e1381]: 1.00x
+                              - generic [ref=f30e1382]:
+                                - button "0.5x" [ref=f30e1383] [cursor=pointer]
+                                - button "1x" [ref=f30e1384] [cursor=pointer]
+                                - button "2x" [ref=f30e1385] [cursor=pointer]
+                                - button "4x" [ref=f30e1386] [cursor=pointer]
+                - generic [ref=f30e1410]:
+                  - button "Mute" [ref=f30e1412] [cursor=pointer]
+                  - generic [ref=f30e1415]:
+                    - button "Add to agent chat" [ref=f30e1416] [cursor=pointer]
+                    - button "Split" [ref=f30e1419] [cursor=pointer]
+                    - button "Delete" [ref=f30e1422] [cursor=pointer]
+                    - button "More actions" [ref=f30e1425] [cursor=pointer]
+              - generic [ref=f30e1430]:
+                - generic [ref=f30e1434]:
+                  - generic [ref=f30e1435]:
+                    - button "Composition" [ref=f30e1437] [cursor=pointer]:
+                      - generic [ref=f30e1440]: Composition 1
+                    - button "Timeline tool" [ref=f30e1444] [cursor=pointer]
+                    - generic [ref=f30e1449]:
+                      - button "Undo" [ref=f30e1450] [cursor=pointer]
+                      - button "Redo" [disabled] [ref=f30e1453]
+                    - generic [ref=f30e1457]:
+                      - text: 0:00
+                      - generic [ref=f30e1458]: / 0:52
+                  - button "Play" [ref=f30e1460] [cursor=pointer]
+                  - generic [ref=f30e1465]:
+                    - generic [ref=f30e1466]:
+                      - button "Magnetic storyline" [pressed] [ref=f30e1467] [cursor=pointer]
+                      - button "Linked clips" [pressed] [ref=f30e1470] [cursor=pointer]
+                      - button "Edge snapping" [pressed] [ref=f30e1473] [cursor=pointer]
+                    - generic [ref=f30e1477]:
+                      - button "Zoom out" [ref=f30e1478] [cursor=pointer]
+                      - generic [ref=f30e1480]:
+                        - slider "Zoom" [ref=f30e1485] [cursor=pointer]
+                        - button "Zoom to fit" [ref=f30e1486] [cursor=pointer]
+                      - button "Zoom in" [ref=f30e1488] [cursor=pointer]
+                    - button "Fullscreen" [ref=f30e1491] [cursor=pointer]
+                    - button "Collapse timeline" [ref=f30e1494] [cursor=pointer]
+                - generic [ref=f30e1500]:
+                  - generic [ref=f30e1501]:
+                    - generic [ref=f30e1502]: 0:00:00
+                    - generic [ref=f30e1505]:
+                      - generic [ref=f30e1507]:
+                        - generic "Storyline · Visual track 1" [ref=f30e1508]: V1
+                        - button "Actions for Storyline · Visual track 1" [ref=f30e1509] [cursor=pointer]
+                      - generic [ref=f30e1515]:
+                        - generic "Audio track 1" [ref=f30e1516]: A1
+                        - button "Actions for Audio track 1" [ref=f30e1517] [cursor=pointer]
+                  - generic [ref=f30e1524]:
+                    - generic [ref=f30e1525]:
+                      - generic [ref=f30e1529] [cursor=pointer]:
+                        - generic: 0:15
+                        - generic: 0:30
+                        - generic: 0:45
+                        - generic: 1:00
+                        - generic: 1:15
+                      - generic [ref=f30e1551]: 0:00
+                    - generic [ref=f30e1553]:
+                      - button [ref=f30e1557] [cursor=pointer]
+                      - generic [ref=f30e1572]:
+                        - button "This is commit-to-task. It turns real Zod commits into tasks that test coding agents." [ref=f30e1676] [cursor=pointer]
+                        - 'button "Step one: generate a task from a real feature, with a single command." [ref=f30e1579] [cursor=pointer]'
+                        - 'button "Step two: inspect the package. Every requirement comes from the commit message, the docs, and the test names." [ref=f30e1677] [cursor=pointer]'
+                        - 'button "Step three: check the rewards. Doing nothing scores zero. The real patch scores one. A broken patch scores below one." [ref=f30e1678] [cursor=pointer]'
+                        - 'button "Step four: review all five results, from the local replay and the official Harbor run." [ref=f30e1679] [cursor=pointer]'
+                        - button "The base commit is real. The upstream tests stay hidden. And any regression drops the reward to zero." [ref=f30e1680] [cursor=pointer]
+                        - button "Real commits in. Verified tasks out." [ref=f30e1681] [cursor=pointer]
+            - generic [ref=f30e1614]:
+              - generic [ref=f30e1615]:
+                - tablist [ref=f30e1617]:
+                  - tab "Chat" [selected] [ref=f30e1618] [cursor=pointer]
+                  - tab "Comment" [ref=f30e1620] [cursor=pointer]
+                - generic [ref=f30e1622]:
+                  - generic [ref=f30e1623]: Alpha
+                  - button "New Chat" [ref=f30e1624] [cursor=pointer]
+                  - button "Chat History" [ref=f30e1627] [cursor=pointer]
+              - generic [ref=f30e1631]:
+                - generic [ref=f30e1640]:
+                  - heading "Direct the Studio Agent" [level=5] [ref=f30e1645]
+                  - paragraph [ref=f30e1646]: Describe what you want. The agent can look through your library and help you think through the project.
+                  - generic [ref=f30e1647]:
+                    - button "What's in my library?" [ref=f30e1648] [cursor=pointer]
+                    - button "Help me plan this project" [ref=f30e1649] [cursor=pointer]
+                    - button "Suggest a visual style" [ref=f30e1650] [cursor=pointer]
+                - generic [ref=f30e1653]:
+                  - generic [ref=f30e1654]:
+                    - generic [aria-hidden]:
+                      - generic: Describe what you want to create...
+                    - textbox [ref=f30e1656]:
+                      - paragraph [ref=f30e1657]
+                  - generic [ref=f30e1659]:
+                    - generic [ref=f30e1660]:
+                      - button "Add reference" [ref=f30e1661] [cursor=pointer]
+                      - button "Permissions" [ref=f30e1664] [cursor=pointer]:
+                        - generic [ref=f30e1665]: Auto under 1,000 credits
+                    - button "Send" [disabled] [ref=f30e1669]
+          - status [ref=f30e1675]
+    - dialog [ref=f30e1683]:
+      - generic [ref=f30e1685]:
+        - tablist [ref=f30e1686]:
+          - tab "Export" [active] [selected] [ref=f30e1687] [cursor=pointer]
+          - tab "History" [ref=f30e1688] [cursor=pointer]
+        - tabpanel "Export" [ref=f30e1690]:
+          - generic [ref=f30e1691]:
+            - generic [ref=f30e1692]:
+              - generic [ref=f30e1693]: Media type
+              - combobox [ref=f30e1694] [cursor=pointer]:
+                - generic: Video
+            - generic [ref=f30e1698]:
+              - generic [ref=f30e1699]: Quality
+              - combobox [ref=f30e1700] [cursor=pointer]:
+                - generic: High Quality
+            - generic [ref=f30e1704]:
+              - generic [ref=f30e1705]: Range
+              - radiogroup "Export range" [ref=f30e1706]:
+                - radio "Entire timeline" [checked] [ref=f30e1707] [cursor=pointer]
+                - radio "In – Out range" [ref=f30e1708] [cursor=pointer]
+            - paragraph [ref=f30e1709]:
+              - text: The video will include a watermark.
+              - button "Upgrade your subscription to remove it." [ref=f30e1710] [cursor=pointer]
+            - button "Export" [ref=f30e1711] [cursor=pointer]
+  - status [ref=f30e12]
+  - region "Notifications alt+T"
+  - alert [ref=f30e13]: Studio | ElevenLabs
+  - iframe [aria-hidden] [ref=f30e754]
+  - button [aria-hidden]

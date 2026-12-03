@@ -18,8 +18,9 @@
    F2P 4–10, P2P 2103–2703, mutation detected in all five; base suite fully green at
    every starting commit; point to `outputs/harbor_validation.json`, `outputs/validation.json`
    and evidence logs.
-7. **Demo** — generate one task, show the package tree and `instruction.md`, show
-   nop vs oracle reward files, show a mutant reward, then show the five-task summary.
+7. **Demo** — play `outputs/demo/voiceover-demo.mp4` (ElevenLabs voiceover): generate
+   one task, show the package tree and `instruction.md`, show nop vs oracle rewards,
+   show a mutant reward, then show the five-task summary.
 8. **Design choices** — no LLM in critical path, source-only oracle, hidden tests,
    auto-reject invalid tasks, deterministic git replay.
 9. **Limits / next** — official Docker-host `harbor run`, optional LLM instruction

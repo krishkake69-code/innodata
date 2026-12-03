@@ -105,6 +105,8 @@ reward 0.0, oracle reward 1.0, zero exceptions, as recorded in `outputs/harbor_v
 and the job logs under `outputs/harbor/`. The local replay in `outputs/validation.json`
 uses the same `grade.py` and reward rule.
 
-`DEMO.md` is the recording script for the walkthrough video; the video itself still
-needs to be captured on a machine with screen recording. Finalist presentation is
-scheduled for December 20.
+The walkthrough video was produced in ElevenLabs Studio with the "Add voiceover" tool
+(the provided 53-second script, Eleven v4 model, Alice voice) and saved as
+`outputs/demo/voiceover-demo.mp4` (1920x1080 H.264 + AAC, ~57 s). `DEMO.md` contains
+the script used for the on-screen portion. Finalist presentation is scheduled for
+December 20.

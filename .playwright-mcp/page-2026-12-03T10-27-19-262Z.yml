@@ -1,0 +1,829 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e17]:
+      - paragraph [ref=e18]:
+        - generic [ref=e19]: Get your first month for only $1
+        - generic [ref=e21]: Ends December 15
+      - link "Subscribe" [ref=e25] [cursor=pointer]:
+        - /url: /pricing
+    - generic [ref=e31]:
+      - link "Skip to content" [ref=e32] [cursor=pointer]:
+        - /url: "#content"
+      - navigation [ref=e34]:
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link "ElevenLabs" [ref=e37] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e42]:
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - button "Products" [ref=e45] [cursor=pointer]
+              - listitem [ref=e47]:
+                - button "Solutions" [ref=e48] [cursor=pointer]
+              - listitem [ref=e50]:
+                - link "Customers" [ref=e51] [cursor=pointer]:
+                  - /url: /customer-stories
+              - listitem [ref=e53]:
+                - button "Resources" [ref=e54] [cursor=pointer]
+              - listitem [ref=e56]:
+                - link "Enterprise" [ref=e57] [cursor=pointer]:
+                  - /url: /enterprise
+              - listitem [ref=e59]:
+                - link "Pricing" [ref=e60] [cursor=pointer]:
+                  - /url: /pricing
+      - generic [ref=e64]:
+        - link "Log in" [ref=e65] [cursor=pointer]:
+          - /url: /app/sign-in
+        - link "Sign up" [ref=e66] [cursor=pointer]:
+          - /url: /app/sign-up
+    - generic [ref=e71]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Bringing technology to life" [level=1] [ref=e79]:
+            - text: Bringing
+            - generic [ref=e80]: technology to life
+          - generic [ref=e82]:
+            - link "Sign up" [ref=e83] [cursor=pointer]:
+              - /url: /app/sign-up
+            - link "Contact sales" [ref=e84] [cursor=pointer]:
+              - /url: /contact-sales
+        - heading "Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator." [level=2] [ref=e86]
+      - generic [ref=e97]:
+        - tablist [ref=e104]:
+          - tab "ElevenCreative" [selected] [ref=e105] [cursor=pointer]
+          - tab "ElevenAgents" [ref=e113] [cursor=pointer]
+          - tab "ElevenAPI" [ref=e121] [cursor=pointer]
+        - tabpanel "ElevenCreative" [ref=e129]:
+          - generic [ref=e131]:
+            - tablist [ref=e136]:
+              - tab "AI Voice Generator" [selected] [ref=e137] [cursor=pointer]
+              - tab "Text to Speech" [ref=e143] [cursor=pointer]
+              - tab "Music" [ref=e149] [cursor=pointer]
+              - tab "Speech to Text" [ref=e155] [cursor=pointer]
+              - tab "Voice Cloning" [ref=e161] [cursor=pointer]
+              - tab "Dubbing" [ref=e167] [cursor=pointer]
+            - tabpanel "AI Voice Generator" [ref=e173]:
+              - generic [ref=e175]:
+                - generic [ref=e179]:
+                  - button "Play Nassim - Corporate Narrator preview" [disabled] [ref=e182]
+                  - button "Play Christopher - Smooth, Deep and Engaging preview" [disabled] [ref=e191]
+                  - button "Play Jessica Anne Bogart - Eloquent Villain preview" [ref=e200] [cursor=pointer]
+                  - button "Play James - Husky Storyteller preview" [ref=e209] [cursor=pointer]
+                  - button "Play Mark - Natural Conversations preview" [ref=e218] [cursor=pointer]
+                  - button "Play Hope - Social Media preview" [disabled] [ref=e227]
+                - generic [ref=e237]:
+                  - generic [ref=e239]:
+                    - generic [ref=e241]:
+                      - paragraph [ref=e242]:
+                        - link "Advertisement" [disabled]:
+                          - /url: /app/voice-library?use_cases=advertisement
+                      - paragraph [ref=e243]: Persuasive voices that drive action and brand recall.
+                    - generic [ref=e244]:
+                      - paragraph [ref=e245]:
+                        - link "Characters" [disabled]:
+                          - /url: /app/voice-library?use_cases=characters_animation
+                      - paragraph [ref=e246]: Playful and engaging voices for cartoons or video games.
+                    - generic [ref=e247]:
+                      - paragraph [ref=e248]:
+                        - link "Narration" [ref=e249] [cursor=pointer]:
+                          - /url: /app/voice-library?use_cases=narrative_story
+                      - paragraph [ref=e253]: Expressive voices that bring audiobooks and podcasts to life.
+                    - generic [ref=e254]:
+                      - paragraph [ref=e255]:
+                        - link "Conversational" [disabled]:
+                          - /url: /app/voice-library?use_cases=conversational
+                      - paragraph [ref=e256]: Natural voices perfect for informal scenarios.
+                    - generic [ref=e258]:
+                      - paragraph [ref=e259]:
+                        - link "Social Media" [disabled]:
+                          - /url: /app/voice-library?use_cases=social_media
+                      - paragraph [ref=e260]: Trendy, attention-grabbing voices for short-form content.
+                  - generic:
+                    - button "Previous voice" [ref=e262] [cursor=pointer]
+                    - button "Next voice" [ref=e266] [cursor=pointer]
+              - link "Sign up" [ref=e270] [cursor=pointer]:
+                - /url: /app/sign-up?redirect=%2Fapp%2Fvoice-library
+      - generic [ref=e276]:
+        - heading "Trusted by leading developers and enterprises" [level=2] [ref=e278]
+        - link "Read all stories" [ref=e282] [cursor=pointer]:
+          - /url: /customer-stories
+      - heading "Two platforms built on the same research foundation" [level=2] [ref=e326]
+      - generic [ref=e332]:
+        - generic [ref=e335]:
+          - heading [level=3] [ref=e336]:
+            - link "ElevenCreative" [ref=e337] [cursor=pointer]:
+              - /url: /creative
+          - paragraph [ref=e340]: Generate ultra-realistic speech, videos, music, and sound effects.
+        - img "ElevenCreative app interface showing options for voiceover, flow creation, and voice cloning." [ref=e344]
+        - generic [ref=e346]:
+          - heading [level=3] [ref=e347]:
+            - link "ElevenAgents" [ref=e348] [cursor=pointer]:
+              - /url: /agents
+          - paragraph [ref=e351]: Configure, deploy and monitor conversational agents.
+        - img "ElevenAgents app interface showing call statistics and two high severity alerts on error and resolution rates." [ref=e355]
+      - generic [ref=e365]:
+        - paragraph [ref=e366]: ElevenCreative
+        - generic [ref=e367]:
+          - heading "Create, edit, and localize in one AI platform" [level=2] [ref=e368]
+          - link "Learn more" [ref=e371] [cursor=pointer]:
+            - /url: /creative
+        - heading "Create ultra-realistic speech, turn ideas into videos, compose music in any genre, or design immersive sound effects. Craft your next film, ad, campaign, social content, audiobook, or podcast with our creative platform." [level=3] [ref=e373]
+      - generic [ref=e379]:
+        - generic [ref=e380]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "All-in-one AI editor" [level=3] [ref=e381]
+                - paragraph [ref=e382]: Create podcasts, audiobooks and voiceovers in an editor built on all of ElevenLabs’ audio research.
+              - generic [ref=e383]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Amidst the outer atmosphere of the planet Aurora, the sky shimmered with fractured light, as though the planet's veil were made of stained glass suspended in space.
+                        - generic: Sensors pulsed with irregular patterns, the kind no algorithm could quite reconcile.
+                    - generic: Amidst the outer atmosphere of the planet Aurora, the sky shimmered with fractured light, as though the planet's veil were made of stained glass suspended in space.
+        - generic [ref=e384]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3] [ref=e385]:
+                  - link "Ultra-realistic speech" [ref=e386] [cursor=pointer]:
+                    - /url: /text-to-speech
+                - paragraph [ref=e390]: Create controllable, expressive speech layered across 90+ languages.
+              - generic [ref=e395]:
+                - generic [ref=e398]:
+                  - generic: In the ancient land of Eldoria, where skies shimmered and forests, whispered secrets to the wind, lived a dragon named Zephyros. [sarcastically] Not the “burn it all down” kind... [giggles] but he was gentle, wise, with eyes like old stars. [whispers] Even the birds fell silent when he passed.
+                  - textbox "Enter your text here, ElevenLabs AI Voice Generator will read it for you" [ref=e399]: In the ancient land of Eldoria, where skies shimmered and forests, whispered secrets to the wind, lived a dragon named Zephyros. [sarcastically] Not the “burn it all down” kind... [giggles] but he was gentle, wise, with eyes like old stars. [whispers] Even the birds fell silent when he passed.
+                - generic [ref=e401]:
+                  - generic [ref=e402]:
+                    - button "English Language" [ref=e403] [cursor=pointer]:
+                      - generic [ref=e404]: English
+                    - combobox [ref=e411]
+                  - generic [ref=e413]:
+                    - button "Spuds Oxley Voice" [ref=e414] [cursor=pointer]:
+                      - generic [ref=e415]: Spuds Oxley
+                    - combobox [ref=e422]
+                  - button "Play" [ref=e423] [cursor=pointer]
+        - generic [ref=e424]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3] [ref=e425]:
+                  - link "Music" [ref=e426] [cursor=pointer]:
+                    - /url: /music
+                - paragraph [ref=e430]: Generate studio-quality tracks instantly, any genre, any style, vocals or instrumental.
+        - generic [ref=e431]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3] [ref=e432]:
+                  - link "SFX" [ref=e433] [cursor=pointer]:
+                    - /url: /sound-effects
+                - paragraph [ref=e437]: Create custom sound effects, soundscapes and ambient audio or search the SFX library.
+        - generic [ref=e438]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3] [ref=e439]:
+                  - link "Voices" [ref=e440] [cursor=pointer]:
+                    - /url: /voice-cloning
+                - paragraph [ref=e444]: Clone your voice, design one from a prompt, or explore 17,500+ voices from the library.
+        - generic [ref=e445]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3] [ref=e446]:
+                  - link "Image & Video" [ref=e447] [cursor=pointer]:
+                    - /url: /video
+                - paragraph [ref=e453]:
+                  - text: Create or edit images with our
+                  - link "AI image generator" [ref=e454] [cursor=pointer]:
+                    - /url: /image
+                  - text: and turn them into videos with our
+                  - link "AI video generator" [ref=e455] [cursor=pointer]:
+                    - /url: /video
+                  - text: .
+      - generic [ref=e460]:
+        - generic [ref=e461]:
+          - tablist [ref=e462]:
+            - tab "NVIDIA" [selected] [ref=e463] [cursor=pointer]
+            - tab "Clay" [ref=e466] [cursor=pointer]
+            - tab "Duolingo" [ref=e469] [cursor=pointer]
+          - generic [ref=e472]:
+            - tabpanel "NVIDIA" [ref=e473]:
+              - generic [ref=e474]:
+                - paragraph [ref=e475]:
+                  - generic [ref=e476]: NVIDIA
+                - paragraph [ref=e477]: Using synthetic voice technology to power multilingual marketing content
+            - generic:
+              - generic:
+                - paragraph:
+                  - link:
+                    - /url: /blog/clay-scales-content-production-and-agility-with-elevencreative
+                    - text: Clay
+                - paragraph: Streamlining product updates and localization with AI voices
+            - generic:
+              - generic:
+                - paragraph:
+                  - generic: Duolingo
+                - paragraph: Character voices for learning and marketing
+        - link "Get started" [ref=e479] [cursor=pointer]:
+          - /url: /app/sign-up
+      - generic [ref=e489]:
+        - paragraph [ref=e490]: Black Friday
+        - generic [ref=e491]:
+          - heading "Up to 55% off" [level=2] [ref=e492]
+          - paragraph [ref=e493]: annual plans
+        - paragraph [ref=e494]: Get up to 55% off Creator and Pro annual plans. Unlock the possibilities of ElevenLabs for less.
+        - link "Claim now" [ref=e496] [cursor=pointer]:
+          - /url: /black-friday-promo
+        - generic [ref=e499]:
+          - group "Up to 55% off":
+            - generic:
+              - generic [ref=e501] [cursor=pointer]:
+                - img "API 2"
+              - generic [ref=e503] [cursor=pointer]:
+                - img "Cover 3"
+              - generic [ref=e505] [cursor=pointer]:
+                - img "Cover 2"
+              - generic [ref=e507] [cursor=pointer]:
+                - img "Agents 2"
+              - generic [ref=e509] [cursor=pointer]:
+                - img "Core 1"
+              - generic [ref=e511] [cursor=pointer]:
+                - img "API 1"
+              - generic [ref=e513] [cursor=pointer]:
+                - img "Agents 1"
+              - generic [ref=e515]:
+                - img "Cover 1"
+      - generic [ref=e525]:
+        - paragraph [ref=e526]: ElevenAgents
+        - generic [ref=e527]:
+          - heading "Deploy agents that talk, type, and take action" [level=2] [ref=e528]
+          - link "Learn more" [ref=e531] [cursor=pointer]:
+            - /url: /agents
+        - heading "Configure, deploy and monitor natural, human-sounding agents in 90+ languages with leading accuracy and ultra-low latency across voice or chat." [level=3] [ref=e533]
+      - generic [ref=e539]:
+        - generic [ref=e540]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "Omnichannel agents" [level=3] [ref=e541]
+                - paragraph [ref=e542]: Agents listen, read and interact just like humans would across phone, chat, email and WhatsApp.
+              - generic [ref=e543]:
+                - generic:
+                  - generic:
+                    - generic: Can I get a refund?
+                    - generic: Sure. Can you share your order number please?
+                    - generic: It's EL4543490
+                    - generic:
+                      - generic:
+                        - generic: Thank you. I have initiated the order refund process.
+                        - generic: Refund completed
+        - generic [ref=e544]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "Analytics" [level=3] [ref=e545]
+                - paragraph [ref=e546]: Easily measure success rates and CX metrics, optimizing flows over time.
+              - generic [ref=e549]:
+                - generic [ref=e550]: Resolution Rate
+                - generic [ref=e551]: 83.4%
+                - generic [ref=e553]:
+                  - generic [ref=e555]:
+                    - generic:
+                      - generic:
+                        - generic: "V1: 87.37%"
+                        - generic: "V2: 61.71%"
+                  - generic [ref=e556]:
+                    - generic [ref=e557]: 17 Aug
+                    - generic [ref=e558]: 24 Aug
+        - generic [ref=e559]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "Testing" [level=3] [ref=e560]
+                - paragraph [ref=e561]: Simulate real-world conversations to validate agents behave as expected before deployment.
+        - generic [ref=e562]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "Guardrails" [level=3] [ref=e563]
+                - paragraph [ref=e564]: Establish clear behavioral and compliance rules that keep agent responses aligned with policy.
+        - generic [ref=e565]:
+          - generic:
+            - generic:
+              - generic:
+                - heading "Workflows" [level=3] [ref=e566]
+                - paragraph [ref=e567]: Handle complex conversation flows, apply business logic and connect securely to systems.
+      - generic [ref=e572]:
+        - generic [ref=e573]:
+          - tablist [ref=e574]:
+            - tab "Deliveroo" [selected] [ref=e575] [cursor=pointer]
+            - tab "Meesho" [ref=e578] [cursor=pointer]
+            - tab "Cars24" [ref=e581] [cursor=pointer]
+          - generic [ref=e584]:
+            - tabpanel "Deliveroo" [ref=e585]:
+              - generic [ref=e586]:
+                - paragraph [ref=e587]:
+                  - link "Deliveroo" [ref=e588] [cursor=pointer]:
+                    - /url: /blog/deliveroo
+                - paragraph [ref=e591]: Using voice agents to enhance rider and restaurant experience
+            - generic:
+              - generic:
+                - paragraph:
+                  - link:
+                    - /url: /blog/meesho
+                    - text: Meesho
+                - paragraph: Delivering real-time, multilingual customer support with voice agents
+            - generic:
+              - generic:
+                - paragraph:
+                  - link:
+                    - /url: /blog/cars24
+                    - text: Cars24
+                - paragraph: Powering India’s largest voice-driven car retail operation
+        - link "Get started" [ref=e593] [cursor=pointer]:
+          - /url: /app/sign-up
+      - generic [ref=e603]:
+        - paragraph [ref=e604]: ElevenAPI
+        - heading "Or build anything with a powerful host of APIs" [level=2] [ref=e606]
+        - link "Explore docs" [ref=e610] [cursor=pointer]:
+          - /url: /docs/overview/intro
+      - generic [ref=e619]:
+        - generic [ref=e621]:
+          - heading [level=3] [ref=e622]:
+            - link "Text to Speech API" [ref=e623] [cursor=pointer]:
+              - /url: /text-to-speech-api
+          - paragraph [ref=e628]: Independently rated the leading Text to Speech models. Choose a model to optimize for consistency, latency or emotional control. All support 29+ languages.
+          - generic [ref=e629]:
+            - generic [ref=e630]:
+              - heading "Eleven Flash" [level=4] [ref=e631]
+              - paragraph [ref=e632]: 75ms latency for conversational usecases
+            - generic [ref=e633]:
+              - heading "Eleven Multilingual" [level=4] [ref=e634]
+              - paragraph [ref=e635]: Best lifelike consistent speech
+            - generic [ref=e636]:
+              - heading "Eleven v4" [level=4] [ref=e637]
+              - paragraph [ref=e638]: Our most emotive model yet
+        - generic [ref=e641]:
+          - generic "Text to speech API TypeScript example" [ref=e642]:
+            - code [ref=e646]: "import { ElevenLabsClient } from \"@elevenlabs/elevenlabs-js\"; const client = new ElevenLabsClient({ apiKey: \"YOUR_API_KEY\" }); await client.textToSpeech.convert(\"JBFqnCBsd6RMkjVDRZzb\", { outputFormat: \"mp3_44100_128\", text: \"The first move is what sets everything in motion.\", modelId: \"eleven_v4\", });"
+          - button "Copy" [ref=e650] [cursor=pointer]
+      - generic [ref=e663]:
+        - generic [ref=e665]:
+          - heading [level=3] [ref=e666]:
+            - link "Speech to Text API" [ref=e667] [cursor=pointer]:
+              - /url: /speech-to-text-api
+          - paragraph [ref=e672]:
+            - text: The
+            - link "most accurate ASR model" [ref=e673] [cursor=pointer]:
+              - /url: /speech-to-text
+            - text: . Low cost and supporting speaker diarization and character level timestamps.
+          - generic [ref=e675]:
+            - heading "Eleven Scribe" [level=4] [ref=e676]
+            - paragraph [ref=e677]: 98% accuracy
+        - img "Scribe" [ref=e681]
+      - generic [ref=e690]:
+        - generic [ref=e692]:
+          - heading [level=3] [ref=e693]:
+            - link "Music API" [ref=e694] [cursor=pointer]:
+              - /url: /eleven-music-api
+          - paragraph [ref=e699]: Studio-grade music with natural language prompts in any genre, style or structure.
+          - generic [ref=e701]:
+            - heading "Music" [level=4] [ref=e702]
+            - paragraph [ref=e703]: Built in partnership with artists, labels, and publishers. Cleared for broad commercial use. Commercial rights vary by subscription tier.
+        - generic [ref=e706]:
+          - generic "Music API TypeScript example" [ref=e707]:
+            - code [ref=e711]: "import { ElevenLabsClient } from \"@elevenlabs/elevenlabs-js\"; const { music } = new ElevenLabsClient(); const compositionPlan = await music.compositionPlan.create({ prompt: \"Fast-paced electronic track for a video...\", musicLengthMs: 10000, });"
+          - button "Copy" [ref=e715] [cursor=pointer]
+      - heading "Showcasing the global impact of AI audio research" [level=2] [ref=e731]
+      - generic [ref=e736]:
+        - tablist "Case studies" [ref=e741]:
+          - tab "ElevenCreative" [selected] [ref=e742] [cursor=pointer]
+          - tab "ElevenAgents" [ref=e748] [cursor=pointer]
+        - tabpanel "ElevenCreative" [ref=e754]:
+          - generic [ref=e757]:
+            - generic [ref=e758]:
+              - generic [ref=e759]:
+                - link "ElevenLabs showcases multilingual AI voice technology with NVIDIA ACE at Computex" [ref=e760] [cursor=pointer]:
+                  - /url: /blog/nvidia-ace-at-computex
+                - link:
+                  - /url: /blog/elevenlabs-revives-salvador-dalis-voice-with-a-surreal-ai-twist
+                  - generic: ElevenLabs AI voice revives Salvador Dalí with a surreal twist
+              - generic [ref=e769]:
+                - link:
+                  - /url: /blog/ukrainian-public-services
+                  - generic: "Ukrainian public services will speak through AI: announcing a partnership with ElevenLabs"
+                - link "Matthew McConaughey’s Lyrics of Livin’ expands with ElevenLabs" [ref=e770] [cursor=pointer]:
+                  - /url: /blog/elevenlabs-welcomes-matthew-mcconaughey-as-new-investor
+            - generic [ref=e773]:
+              - link:
+                - /url: /blog/deutsche-telekom-and-elevenlabs-announce-partnership
+                - generic: Bringing ElevenLabs' AI voice agents to the customer service of Europe’s largest Telco
+              - link "ElevenLabs Impact Announces $1B In-Kind Donation and Releases Original Docuseries" [ref=e774] [cursor=pointer]:
+                - /url: /impact
+      - generic [ref=e790]:
+        - heading "Research that redefines human technology interaction" [level=2] [ref=e792]
+        - paragraph [ref=e794]: Our vision is to make communication and creation with technology seamless. We build our own foundational models, beginning with the first human-like voice model and now extending far beyond voice.
+      - generic [ref=e800]:
+        - button "Previous" [ref=e801] [cursor=pointer]
+        - button "Next" [ref=e804] [cursor=pointer]
+        - generic [ref=e809]:
+          - tablist "ElevenLabs history":
+            - 'tab "Event 1: Eleven Multilingual v2. Aug 2023" [ref=e811]'
+            - 'tab "Event 2: Eleven Turbo v2. Nov 2023" [ref=e814]'
+            - 'tab "Event 3: Eleven Flash v2.5. Dec 2024" [ref=e817]'
+            - 'tab "Event 4: Scribe. Feb 2025" [ref=e820]'
+            - 'tab "Event 5: Eleven v3. Jun 2025" [ref=e823]'
+            - 'tab "Event 6: Eleven Music. Aug 2025" [ref=e826]'
+            - 'tab "Event 7: Scribe v3 Live. Nov 2025" [ref=e829]'
+            - 'tab "Event 8: Scribe v3. Jan 2026" [ref=e832]'
+            - 'tab "Event 9: Expressive Mode for Agents. Feb 2026" [ref=e835]'
+            - 'tab "Event 10: Music v2. May 2026" [ref=e838]'
+            - 'tab "Event 11: Dubbing v2. May 2026" [ref=e841]'
+            - 'tab "Event 12: Eleven v4. Sep 2026" [selected] [ref=e844]'
+        - generic:
+          - generic:
+            - heading [level=3]: Eleven Multilingual v2
+          - generic:
+            - paragraph: Our most consistent and lifelike Text to Speech model
+            - paragraph: Aug 2023
+        - generic:
+          - generic:
+            - heading [level=3]: Eleven Turbo v2
+          - generic:
+            - paragraph: Our high-quality, low-latency Text to Speech model
+            - paragraph: Nov 2023
+        - generic:
+          - generic:
+            - heading [level=3]: Eleven Flash v2.5
+          - generic:
+            - paragraph: Our ultra-low latency Text to Speech model
+            - paragraph: Dec 2024
+        - generic:
+          - generic:
+            - heading [level=3]: Scribe
+          - generic:
+            - paragraph: The original Scribe model, later surpassed by Scribe v3
+            - paragraph: Feb 2025
+        - generic:
+          - generic:
+            - heading [level=3]: Eleven v3
+          - generic:
+            - paragraph: The most expressive Text to Speech model ever released
+            - paragraph: Jun 2025
+        - generic:
+          - generic:
+            - heading [level=3]: Eleven Music
+          - generic:
+            - paragraph: One of the highest quality AI music models, built in partnership with artists, labels, and publishers.
+            - paragraph: Aug 2025
+        - generic:
+          - generic:
+            - heading [level=3]: Scribe v3 Live
+          - generic:
+            - paragraph: The most accurate real-time transcription model
+            - paragraph: Nov 2025
+        - generic:
+          - generic:
+            - heading [level=3]: Scribe v3
+          - generic:
+            - paragraph: The most accurate transcription model ever released
+            - paragraph: Jan 2026
+        - generic:
+          - generic:
+            - heading [level=3]: Expressive Mode for Agents
+          - generic:
+            - paragraph: More expressive voice agents, built for real-world customer conversations.
+            - paragraph: Feb 2026
+        - generic:
+          - generic:
+            - heading [level=3]: Music v2
+          - generic:
+            - paragraph: Better vocals, instrumentation, and arrangement across every genre.
+            - paragraph: May 2026
+        - generic:
+          - generic:
+            - heading [level=3]: Dubbing v2
+          - generic:
+            - paragraph: For the first time, the emotion and performance of the original speaker carries across every language.
+            - paragraph: May 2026
+        - 'tabpanel "Event 12: Eleven v4. Sep 2026" [ref=e847]':
+          - heading "Eleven v4" [level=3] [ref=e849]
+          - generic [ref=e850]:
+            - paragraph [ref=e851]: Our fastest and most emotive voice models yet.
+            - paragraph [ref=e852]: Sep 2026
+      - generic [ref=e857]:
+        - heading "Advancing research beyond voice into transcription, music, voice cloning, intelligent agents, and more." [level=3] [ref=e858]
+        - generic [ref=e859]:
+          - article [ref=e860]:
+            - generic [ref=e861]:
+              - time [ref=e865]: Oct 2026
+              - link "How your transcript knows where each word is spoken" [ref=e867] [cursor=pointer]:
+                - /url: /blog/cue-aligner
+                - paragraph [ref=e869]:
+                  - generic [ref=e870]: How your transcript knows where each word is spoken
+          - article [ref=e871]:
+            - generic [ref=e872]:
+              - time [ref=e876]: Sep 2026
+              - link "Introducing Eleven v4, our most emotive model" [ref=e878] [cursor=pointer]:
+                - /url: /blog/eleven-v4
+                - paragraph [ref=e880]:
+                  - generic [ref=e881]: Introducing Eleven v4, our most emotive model
+        - link "Learn more" [ref=e884] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e894]:
+        - heading "Safety, built in" [level=2] [ref=e896]
+        - link "Learn more" [ref=e900] [cursor=pointer]:
+          - /url: /safety
+      - list [ref=e907]:
+        - listitem [ref=e908]:
+          - generic [ref=e909]:
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Moderation" [level=3] [ref=e910]
+                  - paragraph [ref=e911]: We actively monitor content generated with our technology.
+                - img "Moderation"
+        - listitem [ref=e912]:
+          - generic [ref=e913]:
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Accountability" [level=3] [ref=e914]
+                  - paragraph [ref=e915]: We believe misuse must have consequences.
+                - img "Accountability"
+        - listitem [ref=e916]:
+          - generic [ref=e917]:
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Provenance" [level=3] [ref=e918]
+                  - paragraph [ref=e919]: We believe that you should know if audio is AI-generated.
+                - img "Provenance"
+      - generic [ref=e925]:
+        - heading "Latest updates" [level=2] [ref=e927]
+        - link "All posts" [ref=e931] [cursor=pointer]:
+          - /url: /blog
+      - list [ref=e938]:
+        - listitem [ref=e939]:
+          - article [ref=e940]:
+            - img "ElevenLabs’ Mati Staniszewski with Kotoba co-founders Noriyuki Kojima and Jungo Kasa in front of a brick wall." [ref=e942]
+            - heading [level=3] [ref=e943]:
+              - link "Kotoba is joining ElevenLabs" [ref=e944] [cursor=pointer]:
+                - /url: /blog/kotoba
+            - generic [ref=e946]:
+              - term [ref=e947]: Category
+              - definition [ref=e948]: Company
+              - term [ref=e949]: Date
+              - definition [ref=e950]:
+                - time [ref=e951]: Nov 16, 2026
+        - listitem [ref=e952]:
+          - article [ref=e953]:
+            - img "ElevenLabs New York Summit event graphic." [ref=e955]
+            - heading [level=3] [ref=e956]:
+              - 'link "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC" [ref=e957] [cursor=pointer]':
+                - /url: /blog/nyc-summit
+            - generic [ref=e959]:
+              - term [ref=e960]: Category
+              - definition [ref=e961]: Company
+              - term [ref=e962]: Date
+              - definition [ref=e963]:
+                - time [ref=e964]: Nov 11, 2026
+        - listitem [ref=e965]:
+          - article [ref=e966]:
+            - img "Eleven v4" [ref=e968]
+            - heading [level=3] [ref=e969]:
+              - link "Introducing Eleven v4, our most emotive model" [ref=e970] [cursor=pointer]:
+                - /url: /blog/eleven-v4
+            - generic [ref=e972]:
+              - term [ref=e973]: Category
+              - definition [ref=e974]: Research
+              - term [ref=e975]: Date
+              - definition [ref=e976]:
+                - time [ref=e977]: Sep 28, 2026
+    - generic [ref=e980]:
+      - paragraph [ref=e981]: AI Communication Platform
+      - generic [ref=e982]:
+        - link "Talk to sales" [ref=e983] [cursor=pointer]:
+          - /url: /contact-sales
+        - link "Create an AI agent" [ref=e984] [cursor=pointer]:
+          - /url: /app/agents
+    - generic [ref=e988]:
+      - generic [ref=e989]:
+        - link "ElevenLabs" [ref=e990] [cursor=pointer]:
+          - /url: /
+        - button "English" [ref=e996] [cursor=pointer]
+      - list [ref=e1002]:
+        - listitem [ref=e1003]:
+          - paragraph [ref=e1004]:
+            - link "ElevenCreative" [ref=e1005] [cursor=pointer]:
+              - /url: /creative
+          - list [ref=e1006]:
+            - listitem [ref=e1007]:
+              - link "Text to Speech" [ref=e1008] [cursor=pointer]:
+                - /url: /text-to-speech
+            - listitem [ref=e1009]:
+              - link "Speech to Text" [ref=e1010] [cursor=pointer]:
+                - /url: /speech-to-text
+            - listitem [ref=e1011]:
+              - link "Voice Changer" [ref=e1012] [cursor=pointer]:
+                - /url: /voice-changer
+            - listitem [ref=e1013]:
+              - link "Text to Sound Effects" [ref=e1014] [cursor=pointer]:
+                - /url: /sound-effects
+            - listitem [ref=e1015]:
+              - link "Voice Cloning" [ref=e1016] [cursor=pointer]:
+                - /url: /voice-cloning
+            - listitem [ref=e1017]:
+              - link "Voice Isolator" [ref=e1018] [cursor=pointer]:
+                - /url: /voice-isolator
+            - listitem [ref=e1019]:
+              - link "AI Music Generator" [ref=e1020] [cursor=pointer]:
+                - /url: /music
+            - listitem [ref=e1021]:
+              - link "Studio" [ref=e1022] [cursor=pointer]:
+                - /url: /studio
+            - listitem [ref=e1023]:
+              - link "Voice Design" [ref=e1024] [cursor=pointer]:
+                - /url: /voice-design
+            - listitem [ref=e1025]:
+              - link "AI Voice Generator" [ref=e1026] [cursor=pointer]:
+                - /url: /ai-voice-generator
+            - listitem [ref=e1027]:
+              - link "AI Image Generator" [ref=e1028] [cursor=pointer]:
+                - /url: /image
+            - listitem [ref=e1029]:
+              - link "AI Video Generator" [ref=e1030] [cursor=pointer]:
+                - /url: /video
+            - listitem [ref=e1031]:
+              - link "Ads Engine" [ref=e1032] [cursor=pointer]:
+                - /url: /ads-engine
+        - listitem [ref=e1033]:
+          - paragraph [ref=e1034]:
+            - link "ElevenAgents" [ref=e1035] [cursor=pointer]:
+              - /url: /agents
+          - list [ref=e1036]:
+            - listitem [ref=e1037]:
+              - link "Voice Agents" [ref=e1038] [cursor=pointer]:
+                - /url: /voice-agents
+            - listitem [ref=e1039]:
+              - link "Conversational AI" [ref=e1040] [cursor=pointer]:
+                - /url: /conversational-ai
+            - listitem [ref=e1041]:
+              - link "Integrations" [ref=e1042] [cursor=pointer]:
+                - /url: /agents/integrations
+            - listitem [ref=e1043]:
+              - link "Telecommunications" [ref=e1044] [cursor=pointer]:
+                - /url: /telecommunications
+            - listitem [ref=e1045]:
+              - link "Financial Services" [ref=e1046] [cursor=pointer]:
+                - /url: /financial-services
+            - listitem [ref=e1047]:
+              - link "Healthcare" [ref=e1048] [cursor=pointer]:
+                - /url: /healthcare
+            - listitem [ref=e1049]:
+              - link "Government" [ref=e1050] [cursor=pointer]:
+                - /url: /government
+            - listitem [ref=e1051]:
+              - link "Technology" [ref=e1052] [cursor=pointer]:
+                - /url: /agents/technology
+            - listitem [ref=e1053]:
+              - link "Retail & E-commerce" [ref=e1054] [cursor=pointer]:
+                - /url: /retail-ecommerce
+            - listitem [ref=e1055]:
+              - link "Travel & Hospitality" [ref=e1056] [cursor=pointer]:
+                - /url: /travel-and-hospitality
+            - listitem [ref=e1057]:
+              - link "Customer Support" [ref=e1058] [cursor=pointer]:
+                - /url: /agents/ai-customer-support
+            - listitem [ref=e1059]:
+              - link "Chatbots" [ref=e1060] [cursor=pointer]:
+                - /url: /chatbot
+        - listitem [ref=e1061]:
+          - paragraph [ref=e1062]:
+            - link "ElevenAPI" [ref=e1063] [cursor=pointer]:
+              - /url: /api
+          - list [ref=e1064]:
+            - listitem [ref=e1065]:
+              - link "API Reference" [ref=e1066] [cursor=pointer]:
+                - /url: /docs/api-reference/text-to-speech/convert
+            - listitem [ref=e1067]:
+              - link "Agents API" [ref=e1068] [cursor=pointer]:
+                - /url: /docs/eleven-api/quickstart
+            - listitem [ref=e1069]:
+              - link "Speech Engine" [ref=e1070] [cursor=pointer]:
+                - /url: /docs/overview/capabilities/speech-engine
+            - listitem [ref=e1071]:
+              - link "Dubbing API" [ref=e1072] [cursor=pointer]:
+                - /url: /docs/eleven-api/guides/cookbooks/dubbing
+            - listitem [ref=e1073]:
+              - link "Text to Speech API" [ref=e1074] [cursor=pointer]:
+                - /url: /text-to-speech-api
+            - listitem [ref=e1075]:
+              - link "Speech to Text API" [ref=e1076] [cursor=pointer]:
+                - /url: /speech-to-text-api
+            - listitem [ref=e1077]:
+              - link "Sound Effects API" [ref=e1078] [cursor=pointer]:
+                - /url: /docs/eleven-api/guides/cookbooks/sound-effects
+            - listitem [ref=e1079]:
+              - link "Music API" [ref=e1080] [cursor=pointer]:
+                - /url: /docs/eleven-api/guides/cookbooks/music
+            - listitem [ref=e1081]:
+              - link "API Key" [ref=e1082] [cursor=pointer]:
+                - /url: /app/developers/api-keys
+        - listitem [ref=e1083]:
+          - paragraph [ref=e1084]:
+            - generic [ref=e1085]: Resources
+          - list [ref=e1086]:
+            - listitem [ref=e1087]:
+              - link "Blog" [ref=e1088] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e1089]:
+              - link "Iconic Marketplace" [ref=e1090] [cursor=pointer]:
+                - /url: /iconic-marketplace
+            - listitem [ref=e1091]:
+              - link "Impact Program" [ref=e1092] [cursor=pointer]:
+                - /url: /impact
+            - listitem [ref=e1093]:
+              - link "Startup Grants" [ref=e1094] [cursor=pointer]:
+                - /url: /startup-grants
+            - listitem [ref=e1095]:
+              - link "Help Center" [ref=e1096] [cursor=pointer]:
+                - /url: /docs/help-center/help-center-directory
+            - listitem [ref=e1097]:
+              - link "Webinars" [ref=e1098] [cursor=pointer]:
+                - /url: /webinars
+            - listitem [ref=e1099]:
+              - link "Docs" [ref=e1100] [cursor=pointer]:
+                - /url: /docs/overview/intro
+            - listitem [ref=e1101]:
+              - link "Enterprise" [ref=e1102] [cursor=pointer]:
+                - /url: /enterprise
+            - listitem [ref=e1103]:
+              - link "Trust Center" [ref=e1104] [cursor=pointer]:
+                - /url: https://compliance.elevenlabs.io/
+            - listitem [ref=e1105]:
+              - link "India" [ref=e1106] [cursor=pointer]:
+                - /url: /india
+        - listitem [ref=e1107]:
+          - paragraph [ref=e1108]:
+            - generic [ref=e1109]: Socials
+          - list [ref=e1110]:
+            - listitem [ref=e1111]:
+              - button "X" [ref=e1113] [cursor=pointer]
+            - listitem [ref=e1116]:
+              - button "LinkedIn" [ref=e1118] [cursor=pointer]
+            - listitem [ref=e1121]:
+              - link "GitHub" [ref=e1122] [cursor=pointer]:
+                - /url: https://github.com/elevenlabs
+            - listitem [ref=e1123]:
+              - link "YouTube" [ref=e1124] [cursor=pointer]:
+                - /url: https://www.youtube.com/@elevenlabs?sub_confirmation=1
+            - listitem [ref=e1125]:
+              - link "Discord" [ref=e1126] [cursor=pointer]:
+                - /url: https://discord.gg/elevenlabs
+            - listitem [ref=e1127]:
+              - link "TikTok" [ref=e1128] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@elevenlabs
+            - listitem [ref=e1129]:
+              - link "Instagram" [ref=e1130] [cursor=pointer]:
+                - /url: https://www.instagram.com/elevenlabs
+            - listitem [ref=e1131]:
+              - link "Facebook" [ref=e1132] [cursor=pointer]:
+                - /url: https://www.facebook.com/elevenlabsio/
+            - listitem [ref=e1133]:
+              - link "Reddit" [ref=e1134] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/ElevenLabs/
+        - listitem [ref=e1135]:
+          - paragraph [ref=e1136]:
+            - generic [ref=e1137]: Company
+          - list [ref=e1138]:
+            - listitem [ref=e1139]:
+              - link "About" [ref=e1140] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e1141]:
+              - link "Careers" [ref=e1142] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e1143]:
+              - link "Safety" [ref=e1144] [cursor=pointer]:
+                - /url: /safety
+            - listitem [ref=e1145]:
+              - link "Brand & Press Kit" [ref=e1146] [cursor=pointer]:
+                - /url: /brand
+            - listitem [ref=e1147]:
+              - link "ElevenLabs Summit" [ref=e1148] [cursor=pointer]:
+                - /url: /events/elevenlabs-summit
+            - listitem [ref=e1149]:
+              - button "Policies" [ref=e1151] [cursor=pointer]
+            - listitem [ref=e1154]:
+              - button "Cookie Settings" [ref=e1155] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button:
+              - generic: Voice chat

@@ -80,4 +80,8 @@ Docker on this machine was provided by `colima` (`colima start --vm-type=vz`), t
 Docker CLI, and Docker Compose v2. The task Dockerfile fetches only the required commit
 to keep builds fast and installs `ca-certificates` and `python3` for the verifier.
 
+The walkthrough demo video is `outputs/demo/voiceover-demo.mp4` — the screen recording
+with an ElevenLabs-generated voiceover added in Studio (Eleven v4, Alice voice). The
+recording script is `DEMO.md`.
+
 See `TECHNICAL.md`, `DECK_OUTLINE.md`, `DEMO.md`.
